@@ -6,7 +6,8 @@ _If you use racket you can try using this line at the top of your file to get th
 
 _If that doesn't work take a look at_ [SO on SICP](http://stackoverflow.com/questions/13592352/compiling-sicp-picture-exercises-in-drracket)
 
-### Questions and thoughts on the reading _(please label with exercise/page# and your sig)_
+### Questions and thoughts on the reading 
+_(please label with exercise/page# and your sig)_
 
 Fn 23: "bituminous coal" -d
 
