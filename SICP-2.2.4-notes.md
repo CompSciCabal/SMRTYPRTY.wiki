@@ -9,7 +9,7 @@ Or take a look at [SO on SICP](http://stackoverflow.com/questions/13592352/compi
 
 ### Questions and thoughts on the reading 
 
-Fn 23: "bituminous coal" -dann
+Fn 23: "bituminous coal"! -dann
 
 ### Additional Resources
 Nice slides: http://cs.wellesley.edu/~cs111/notes/lectures/07_picture_world_intro.pdf -dann
