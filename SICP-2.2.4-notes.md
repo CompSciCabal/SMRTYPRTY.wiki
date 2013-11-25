@@ -7,7 +7,7 @@ If you use racket you can try using this line at the top of your file to get the
 
 Or take a look at [SO on SICP](http://stackoverflow.com/questions/13592352/compiling-sicp-picture-exercises-in-drracket).
 
-### Questions and thoughts on the reading 
+### Conversational notes 
 
 Fn 23: "bituminous coal"! -dann
 
