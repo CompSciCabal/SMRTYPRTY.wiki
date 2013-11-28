@@ -9,11 +9,11 @@ Or take a look at [SO on SICP](http://stackoverflow.com/questions/13592352/compi
 
 ### Conversational notes 
 
-Pros and cons of representing painters as procedures?
-Closure property over operations: is that vis-a-vis HoF?
-Fn 23: "bituminous coal"
-Pg 179 (Ex 2.44): combinators
-Pg 190 (Ex 2.51): stratified design
+* Pros and cons of representing painters as procedures?
+* Closure property over operations: is that vis-a-vis HoF?
+* Fn 23: "bituminous coal"
+* Pg 179 (Ex 2.44): combinators
+* Pg 190 (Ex 2.51): stratified design
 
 ### Additional Resources
 Nice slides: http://cs.wellesley.edu/~cs111/notes/lectures/07_picture_world_intro.pdf -dann
