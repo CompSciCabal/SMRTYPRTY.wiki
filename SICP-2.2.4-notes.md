@@ -17,3 +17,7 @@ Or take a look at [SO on SICP](http://stackoverflow.com/questions/13592352/compi
 
 ### Additional Resources
 Nice slides: http://cs.wellesley.edu/~cs111/notes/lectures/07_picture_world_intro.pdf -dann
+
+### Discussion
+
+I ended up writing my own [implementation of `draw-line`](https://github.com/CompSciCabal/SMRTYPRTY/blob/master/sicp/chapter-2.2/inaimathi-2.2.4.scm#L284-L315) to get SVG output, which reveals bugs in my exercise code. Anyone got an eye to spare for a quick check? (If you do, note that parts marked "given" are pulled out of the book, so you theoretically don't need to look at them).
