@@ -6,4 +6,4 @@ We use this for meeting notes, problem solving and idea gestation. Use the Pages
 
 If you have thoughts or questions on the reading post them to the most appropriate page and we'll cover them at the meeting.
 
-Also, [things of interest](/things-of-interest).
+Also, [things of interest](https://github.com/CompSciCabal/SMRTYPRTY/wiki/things-of-interest).
