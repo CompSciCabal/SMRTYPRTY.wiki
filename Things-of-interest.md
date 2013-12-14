@@ -1,0 +1,1 @@
+[CLRS Video Lectures](https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PLdjdVU8p6uLrowreTAA8UyucdzKoayLmt&index=1)
