@@ -1,5 +1,5 @@
 Format is
-date: subject (section) [pages & exercises]
+date: subject (section) [pages & exercises] {moderator}
 
 * Jan 10: Huffman Encoding (2.3.4) [11 & 6]
 * Jan 17: Data Representations (2.4) [24 & 4]
