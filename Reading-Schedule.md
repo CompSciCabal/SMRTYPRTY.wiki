@@ -5,7 +5,7 @@ date: subject (section) [pages & exercises] {moderator}
 * Jan 17: Data Representations (2.4) [24 & 4]
 * Jan 24: Generic Operations (2.5.1, 2.5.2) [19 & 10]
 * Jan 31: Symbolic Algebra (2.5.3) [20 & 11]
-* Feb 07: Local State (3.1) [25 & 8]
+* Feb 07: Local State (3.1) [25 & 8] {dann}
 * Feb 14: The Environmental Model (3.2) [20 & 3]
 * Feb 21: Mutable Lists and Queues (3.3.1, 3.3.2) [19 & 12]
 * Feb 28: Mutable Tables and Circuit Simulation (3.3.3, 3.3.4) [25 & 9]
