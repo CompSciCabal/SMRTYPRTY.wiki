@@ -1,7 +1,7 @@
 Format is
 date: subject (section) [pages & exercises] {moderator}
 
-* Jan 10: Huffman Encoding (2.3.4) [11 & 6]
+* Jan 10: Huffman Encoding (2.3.4) [11 & 6] {dann}
 * Jan 17: Data Representations (2.4) [24 & 4]
 * Jan 24: Generic Operations (2.5.1, 2.5.2) [19 & 10]
 * Jan 31: Symbolic Algebra (2.5.3) [20 & 11]
