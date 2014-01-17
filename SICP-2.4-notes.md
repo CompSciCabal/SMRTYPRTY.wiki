@@ -1,0 +1,1 @@
+Here we go (I'm facilitating, so I can't guarantee the completeness of these notes)
