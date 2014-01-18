@@ -16,3 +16,8 @@ If we assume that a message has the same character frequencies as the corpus, [D
 Example: n = 5. Characters: 1, 2, 3, 4, 5; frequencies: 1, 2, 4, 8, 16. Let's take a test message with one 1, two 2s, four 3s, eight 4s, and sixteen 5s. In total: N = 31 characters.
 
 Andrey's encode-symbol: (n+1)N = 6 * 31 = 186. Dann's encode-symbol: 1*16 + 6*8 + 9*4 + 10*2 + 8*1 = 128.
+
+
+### Further Readings
+
+- Finite State Entropy coding [[blog](http://fastcompression.blogspot.com)].
