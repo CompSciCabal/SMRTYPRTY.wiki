@@ -12,4 +12,4 @@ date: subject (section) [pages & exercises] {moderator}
 
 
 Notes for future implementors: 
-[1] We should have broken out Rational Functions as its own section -- this one was quite long.
+1. We should have broken out Rational Functions as its own section -- this one was quite long.
