@@ -1,4 +1,3 @@
-# 2.5.3 -- Symbolic Algebra
 ###### Why do I always get the mathy ones?
 
 ## General questions
@@ -40,8 +39,13 @@ Modify rational-arithmetic to use generic operations, but change `make-rat` so t
 Using `div-terms`, implement `remainder-terms`.
 
 
+Some links:
+
 http://math.ucr.edu/home/baez/roots/
 
 http://johncarlosbaez.wordpress.com/2011/12/11/the-beauty-of-roots/
 
 http://cscheid.github.io/lux/demos/beauty_of_roots/beauty_of_roots.html
+
+
+Also discussed: surreal numbers, polynomial remainders, type hierarchies vs class hierarchies, the "opposite of types", bezier curves and more.
