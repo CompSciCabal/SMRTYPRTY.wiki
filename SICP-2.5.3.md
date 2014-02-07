@@ -1,11 +1,11 @@
 ###### Why do I always get the mathy ones?
 
-## General questions
+### General questions
 
 - Have you ever used "data directed recursion" before?
 - Why don't we apply the same tactic to `terms` as well as polynomials?
 
-## Exercises
+### Exercises
 
 #### 2.87
 Install `=zero?` for polynomials.
