@@ -39,6 +39,8 @@ Modify rational-arithmetic to use generic operations, but change `make-rat` so t
 Using `div-terms`, implement `remainder-terms`.
 
 
+### dann notes
+
 Some links:
 
 http://math.ucr.edu/home/baez/roots/
