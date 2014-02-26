@@ -1,4 +1,5 @@
-Format is
+The reading schedule format is
+
 date: subject (section) [pages & exercises] {moderator}
 
 
