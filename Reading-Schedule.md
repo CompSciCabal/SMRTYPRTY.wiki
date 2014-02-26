@@ -4,26 +4,26 @@ Format is
 * Oct 11: [The Elements of Programming](SICP-1.1) (1.1)
 * Oct 18: [Procedures and the Processes Who Love Them](SICP-1.2) (1.2)
 * Oct 25: [Formulating Abstractions](SICP-1.3) (1.3)
-* Nov 01: [Data Abstraction](SICP-2.1.1-3) (1.3.4 and 2.1.1-3)
+* Nov 01: [Data Abstraction](SICP-2.1.1&3) (1.3.4 & 2.1.1 & 2.1.2 & 2.1.3)
 * Nov 08: [Interval Arithmetic](SICP-2.1.4) (2.1.4)
-* Nov 15: [Hierarchical Structures](SICP-2.2.1-2) (2.2.1-2)
+* Nov 15: [Hierarchical Structures](SICP-2.2.1&2) (2.2.1 & 2.2.2)
 * Nov 22: [Sequences as Conventional Interfaces](SICP-2.2.3) (2.2.3)
 * Nov 29: [A Picture Language](SICP-2.2.4) (2.2.4)
-* Dec 06: [Symbolic Differentiation](SICP-2.3.1-2) (2.3.1-2) [12 & 6]
+* Dec 06: [Symbolic Differentiation](SICP-2.3.1&2) (2.3.1 & 2.3.2) [12 & 6]
 * Dec 13: [Representing Sets](SICP-2.3.3) (2.3.3)
 * Jan 10: [Huffman Encoding](SICP-2.3.4) (2.3.4) [11 & 6] {dann}
 * Jan 17: [Data Representations](SICP-2.4) (2.4) [24 & 4] {leo}
-* Jan 24: [Generic Operations](SICP-2.5.1-2) (2.5.1, 2.5.2) [19 & 10] {scott}
+* Jan 24: [Generic Operations](SICP-2.5.1&2) (2.5.1 & 2.5.2) [19 & 10] {scott}
 * Jan 31: [Symbolic Algebra](SICP-2.5.3) (2.5.3) [20 & 11] {leo/dann}  [1]
 * Feb 07: [Local State](SICP-3.1) (3.1) [25 & 8] {dann}
 * Feb 14: [The Environmental Model](SICP-3.2) (3.2) [20 & 3] {scott}
-* Feb 21: [Mutable Lists and Queues](SICP-3.3.1-2) (3.3.1, 3.3.2) [19 & 12] 
-* Feb 28: [Mutable Tables and Circuit Simulation](SICP-3.3.3-4) (3.3.3, 3.3.4) [25 & 9] {scott}
+* Feb 21: [Mutable Lists and Queues](SICP-3.3.1&2) (3.3.1 & 3.3.2) [19 & 12] 
+* Feb 28: [Mutable Tables and Circuit Simulation](SICP-3.3.3&4) (3.3.3 & 3.3.4) [25 & 9] {scott}
 * Mar 07: [Propagation of Constraints](SICP-3.3.5) (3.3.5) [14 & 5]
 * Mar 14: [Concurrency](SICP-3.4) (3.4) [28 & 12]
-* Mar 21: [Infinite Streams](SICP-3.5.1-2) (3.5.1 & 3.5.2) [24 & 13]
+* Mar 21: [Infinite Streams](SICP-3.5.1&2) (3.5.1 & 3.5.2) [24 & 13]
 * Mar 28: [Exploiting the Stream Paradigm](SICP-3.5.3) (3.5.3) [17 & 14]
-* Apr 04: [Streams and Delayed Evaluation](SICP-3.5.4-5) (3.5.4 & 3.5.5) [17 & 6]
+* Apr 04: [Streams and Delayed Evaluation](SICP-3.5.4&5) (3.5.4 & 3.5.5) [17 & 6]
 
 
 Notes for future implementors: 
