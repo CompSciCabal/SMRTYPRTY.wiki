@@ -1,6 +1,5 @@
-The reading schedule format is
-
-date: subject (section) [pages & exercises] {moderator}
+Format is
+`date: subject (section) [pages & exercises] {moderator}`
 
 
 * Jan 10: Huffman Encoding (2.3.4) [11 & 6] {dann}
