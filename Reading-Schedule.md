@@ -4,7 +4,7 @@ Format is
 * Oct 11: [The Elements of Programming](SICP-1.1) (1.1)
 * Oct 18: [Procedures and the Processes Who Love Them](SICP-1.2) (1.2)
 * Oct 25: [Formulating Abstractions](SICP-1.3) (1.3)
-* Nov 01: [Data Abstraction](SICP-2.1.1&3) (1.3.4 & 2.1.1 & 2.1.2 & 2.1.3)
+* Nov 01: [Data Abstraction](SICP-2.1.1&2&3) (1.3.4 & 2.1.1 & 2.1.2 & 2.1.3)
 * Nov 08: [Interval Arithmetic](SICP-2.1.4) (2.1.4)
 * Nov 15: [Hierarchical Structures](SICP-2.2.1&2) (2.2.1 & 2.2.2)
 * Nov 22: [Sequences as Conventional Interfaces](SICP-2.2.3) (2.2.3)
