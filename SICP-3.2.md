@@ -14,3 +14,6 @@ In K.E. Iverson's [paper](http://www.jsoftware.com/papers/APLPersonalView.htm) I
 - also, why not explicitly put the envs in the diagram? 
 - also, why not show a sequence of frames? 
 - also, this is horrible.
+
+
+[we realized after some conversation that the "environments" don't have an actual existence in the environment, and should probably be big ovals surrounding multiple frames or something. I managed to infect everyone with my confusion and it took a jolly long time before we sorted it all out again.]
