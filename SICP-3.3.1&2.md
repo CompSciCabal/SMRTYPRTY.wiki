@@ -1,4 +1,11 @@
+## This week: Mutable Lists and Queues!
 
+- expression problem
+- first paragraph: walk through slowly
+- persistent data structures
+- catenable deques
+- tortoise and hare
+- free will theorem
 
 
 ## weekly recap message
