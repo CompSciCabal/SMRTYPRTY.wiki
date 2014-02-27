@@ -17,3 +17,26 @@ Discussed FBP, 2D and higher CA, future logistics, TDD, pair programming, DB opt
           - Rackets' `foldl`
           - The `foldl` defined in SICP
 [I think Haskell and SICP agree, yes? Racket is the only oddball I've seen so far.]
+
+
+
+## weekly recap message
+
+Howdy y'all!
+
+We had another fine meeting on Friday, discussing signal-flow decomposition, tries, queens and NaNs. (Which would make a great band name, those last three.) For this coming meeting we've finally arrived at 2.2.4, the rather lionized picture language. 
+
+You can see the last week's notes here: https://github.com/CompSciCabal/SMRTYPRTY/wiki/SICP-2.2.3-notes
+
+And I've started a page for next week's notes: https://github.com/CompSciCabal/SMRTYPRTY/wiki/SICP-2.2.4-notes
+
+Feel free to jot down thoughts, questions and comments ahead of the meeting -- we'll use that page as a communal scratchpad to synchronize our conversation. 
+
+As a PSA, here are a few fun upcoming events that may be of interest:
+https://bentomiso.com/events/bit-bazaar-winter-market-opening-party
+https://www.uniiverse.com/listings/toronto-tech-wrap-up-2013-toronto-RFWNZ
+http://guestlistapp.com/events/211971
+
+Happy coding!﻿
+
+_Nov 24_
