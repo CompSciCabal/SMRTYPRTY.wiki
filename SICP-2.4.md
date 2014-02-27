@@ -36,3 +36,19 @@ Links:
 - https://medium.com/p/8a3b4bedf68c
 - http://journal.stuffwithstuff.com/2012/12/19/the-impoliteness-of-overriding-methods/
 - http://cs.stackexchange.com/questions/2301/categorisation-of-type-systems-strong-weak-dynamic-static/
+
+
+
+## weekly recap message
+
+Hello!
+
+We had great conversation about type theory this past week, with Leo providing the moderation. Sussman and Abelson managed to introduce types, dynamic dispatch, multimethods, message passing, and object orientation in a single chapter, and made it all seem like a natural extension to our previous work and a solution to problems we'd noted in earlier homework implementations. Amazing!
+
+This coming Friday we'll be covering Generic Operations (sections 2.5.1 and 2.5.2), with Scott in the moderator's seat. I'll apply a little coercion (sorry, couldn't resist) by saying that this chapter has some really interesting ideas that you won't want to miss.
+
+Leo's moderation notes, along with a few links to articles I mentioned, are in the wiki: https://github.com/CompSciCabal/SMRTYPRTY/wiki/SICP-2.4-notes
+
+Happy coding!
+
+_Jan 19_
