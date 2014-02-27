@@ -3,6 +3,7 @@
 - expression problem
 - first paragraph: walk through slowly
 - persistent data structures
+- cons cell loops without mutation
 - catenable deques
 - tortoise and hare
 - free will theorem
