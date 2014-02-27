@@ -2,6 +2,8 @@
 
 All the attendees were already a fairly experienced programmers, so in the early chapters Sussman and Abelson's more philosophical sections caught our attention more than the practical parts, and our conversations tended heavily in that direction. Anything not captured in the weekly recap messages has disappeared into the ephemeral abyss.
 
+133.6: "closure" (losing battle) [can everything in a language be closed?]
+137.10: nil wars
 
 ## weekly recap message
 
