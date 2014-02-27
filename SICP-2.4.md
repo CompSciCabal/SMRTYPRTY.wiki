@@ -38,6 +38,7 @@ Links:
 - http://cs.stackexchange.com/questions/2301/categorisation-of-type-systems-strong-weak-dynamic-static/
 
 
+Not links:
 - note 45: multiple arguments of different types -- do we need a multimethod to catch each case?
 - no table passed in for put and get -- they're magical global globbers?
 - oh, btw, there's this OO thing...
