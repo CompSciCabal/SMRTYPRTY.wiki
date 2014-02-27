@@ -51,3 +51,14 @@ Hope your new year is off to a fantastic start. I'm looking forward to catching 
 Happy coding!
 
 _Jan 7 2014_
+
+
+Greetings, friends!
+
+We had a great time chatting about Huffman encoding last night, with the conversation eventually expanding to encompass persistent data structures, referential transparency, analog computers, the dominance of base two, and quantum computing algorithms. We explored the time and space complexities of encoding, decoding and tree building for context-free compression, and traded apocryphal stories of ancient compsci history.
+
+Next week we'll be tackling section 2.4 on Data Representations. Remember the time change: we'll be running from 6:30-8:30, with half an hour of social on either side. Tea, coffee, hot chocolate and cookies provided; feel free to bring additional snacks if inspiration strikes.
+
+Happy coding!
+
+_Jan 11_
