@@ -1,10 +1,7 @@
-# SICP-1.1
-
 All the attendees were already a fairly experienced programmers, so in the early chapters Sussman and Abelson's more philosophical sections caught our attention more than the practical parts, and our conversations tended heavily in that direction. Anything not captured in the weekly recap messages has disappeared into the ephemeral abyss.
 
 
 ## weekly recap message
-
 
 Hi all,
 
@@ -14,3 +11,4 @@ I'll be setting up a github account to compliment this community page. I'll post
 
 Happy Thanksgiving! See you next week!﻿
 
+__Oct 11
