@@ -1,6 +1,21 @@
-# Data Abstraction
+## This week: Data Abstraction!
 
 All the attendees were already a fairly experienced programmers, so in the early chapters Sussman and Abelson's more philosophical sections caught our attention more than the practical parts, and our conversations tended heavily in that direction. Anything not captured in the weekly recap messages has disappeared into the ephemeral abyss.
+
+98: "In general, there are many ways to formulate a process as a procedure. Experienced programmers know how to choose procedural formulations that are particularly perspicuous, and where useful elements of the process are exposed as separate entities that can be reused in other applications." 
+      -- is there a way to automate this? 
+      -- can we "project" into these formulations from basic operations?
+      -- does tacit concatenative programming help here? 
+
+99.61: Leo's "language of maths"
+
+did anyone try newton's method on a non-converging function?
+
+114: "We are using here a powerful strategy of synthesis: wishful thinking."
+
+123.5: two types of formulations -- good idea for a talk!
+
+125: message passing? really?
 
 
 ## weekly recap message
