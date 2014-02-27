@@ -1,5 +1,5 @@
 Format is
-`date: subject (section) [pages & exercises] {moderator}`
+`date: subject (section) [pages & exercises] {moderator} [footnotes]`
 
 * Oct 11: [The Elements of Programming](SICP-1.1) (1.1)
 * Oct 18: [Procedures and the Processes Who Love Them](SICP-1.2) (1.2)
@@ -28,4 +28,4 @@ Format is
 
 Notes for future implementors: 
 
-1. We should have broken out Rational Functions as its own section -- that one was quite long.
+1. We should have broken out Rational Functions into its own section -- that one was quite long.
