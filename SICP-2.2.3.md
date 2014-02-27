@@ -1,4 +1,4 @@
-# Procedures and the Processes Who Love Them
+# Sequences as Conventional Interfaces
 
 Prelude:
 
