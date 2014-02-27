@@ -1,4 +1,4 @@
-# Sequences as Conventional Interfaces
+## This week: Sequences as Conventional Interfaces!
 
 Prelude:
 
