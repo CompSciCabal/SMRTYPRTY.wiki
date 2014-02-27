@@ -11,4 +11,4 @@ I'll be setting up a github account to compliment this community page. I'll post
 
 Happy Thanksgiving! See you next week!﻿
 
-__Oct 11
+_Oct 11_
