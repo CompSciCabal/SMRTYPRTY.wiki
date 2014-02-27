@@ -1,3 +1,5 @@
+# Procedures and the Processes Who Love Them
+
 Prelude:
 
 Discussed FBP, 2D and higher CA, future logistics, TDD, pair programming, DB optimizations. 
