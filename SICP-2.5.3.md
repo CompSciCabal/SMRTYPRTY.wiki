@@ -49,5 +49,21 @@ http://johncarlosbaez.wordpress.com/2011/12/11/the-beauty-of-roots/
 
 http://cscheid.github.io/lux/demos/beauty_of_roots/beauty_of_roots.html
 
+- scary first sentence
+- division seems slightly unnatural... what is a remainder re: polys? "fractional" part?
+- generally the idea is quite easy, which is weird: polys are an awful lot like regular numbers, re: arithmetic
+- tower is not a natural fit for polys... why is that? 
+- Indeed, it is fair to say that we do not yet completely understand coercion. In fact, we do not yet completely understand the concept of a data type. ---- what does that all mean?
+- Euclidean rings
+- GCD is important [still not sure what GCD of polys means]
+- data-directed recursion is awesome -- what is this like in other languages? our arithmetic hierarchy works really well for this.
+- did anyone try it with complex coefficients?
+- how did it work with manually tagging numeric values?
 
 Also discussed: surreal numbers, polynomial remainders, type hierarchies vs class hierarchies, the "opposite of types", bezier curves and more.
+
+
+
+
+## weekly recap message
+
