@@ -20,16 +20,18 @@ This is not a toy problem, at the time this may have been state of the art.  Eve
 So we send a lot of repeated messages and we send identical messages when waiting on a delay.  The event driven model reduces this workload by identifying when changes occur and only propagating those changes.
 
 Parallelizing an event driven model like this is very difficult, the reason being that you don't know a priori whether processing the latest event will create a new event at a time newer than the next one on the event stack and that new one may influence the result of the following one.
-`
-- A (0) -                    -  And(delay=3)  -  D (0)
-                                  |
-- B (0) -  Inverter(delay=1)  -   C (1)
-`
+
+|A (0) | - | - | - | And(delay=3) | -  |D (0)|
+| | | | | | | |
+| B (0) | - | Inverter(delay=1) | - |  C (1) | / | |
+
 The sketch is supposed to show 2 inputs A and B.  B goes into an inverter whose result is C.  A and C are the inputs to the And-gate and D is the output.
 If you flip A and B at time 1, then Both the inverter and the And go on the stack at time 1.  This is not a dag, the intuitive interpretation is that the And should wait to trigger until all of its inputs are done, but we don't have any way to know that in this model.  Instead we just capture this as a new independent event.  Below examining the state as these events are applied, using the notation that an Event triple is (time, node, value), and the state is a quadruple (A, B, C, D).
-Time 1: 
-   Events:  (1, A, 1), (1, B, 1)
-    State:  (A -> 0,  B -> 0, C -> 1, D -> 0 )
+
+```Time 1:
+Events:  (1, A, 1), (1, B, 1)
+State:  (A -> 0,  B -> 0, C -> 1, D -> 0 )```
+
 We process the first event and A turns to 1, this triggers the and gate and updates based on the current A and C values, so we insert an event to change D to 1 at time 4 (1 plus delay 3).  We still have events at time 1 so we don't tick the clock forward yet.
 Time 1:
      Events: (1, B, 1), (4, D, 1)
