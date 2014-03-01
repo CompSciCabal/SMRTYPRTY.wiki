@@ -1,7 +1,9 @@
 Mutable Tables (3.3.3) and Circuit Simulation (3.3.4)
 
 We had a great session on Friday, we discussed some alternative implementations of mutable lists, and covered how we would implement a binary search tree in scheme.  Following that we dove into section 3.3.4 and Circuit Simulation.  In our discussions we spent a lot of time discussing where this event driven model comes from, in the text they seem to assume you know this.  We discussed how the event driven model arises as an optimization in order to simulate digital circuits.  In the real circuit, the clock signal determines the flow of information through the chip, and within each clock cycle a signal travels across every wire, however often the signal being sent is the same as in the last clock cycle so no changes arise in the state of the system.  State Changes only occur when one of the inputs changes, so all we really need to do is track when changes occur, which leads to the event driven model.  Below I've pasted in the notes I made while reading, in particular the digital circuit models lead to interesting and non-intuitive behaviour.
+
 Until next time,
+
 Scott
 
 Sicp notes section 3.3
