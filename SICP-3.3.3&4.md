@@ -67,3 +67,8 @@ This shows how in the process of arriving at the final state, there can be possi
 Page 505, now our digital circuit representation takes on the role of language, referring back to section 1.1 is instructive, but also somehow confusing.  It means with a few routines in our current language we have created another language, and then it makes you think back, what were we tacitly accepting as givens at the outset?  If I was taking ECE 115 we would learn this higher level language first, similarly we simply accepted that we have functions, numbers, symbols, and types.  For programmers the syntax of those constructs forms the language, but where does it start?
 
 Page 512, Footnote 27 the distinction between procedures and data is syntactic sugar, adjust as you please.
+
+
+-------- dann notes -------
+
+Great notes, Scott! I figured I'd tack on a list of a few off-topic topics we discussed: Dwarf Fortress, GreenArrays GA144, the time complexity of binary key/value tables built using cons cells, the difficulty of building a constant-time random access array using cons cells, how hash tables work, rebalancing of trees and hashes, vacuum tube computers, ternary computers, decimal computers, building logic gates from transistors, transistor saturation, combinatorial explosion for hardware testing, parallelizing hardware testing, timing concerns in hardware and dataflow modeling, NAND/XOR basis for circuits, SKI combinator basis for programming, whitespace language, Idris, dependent types.
