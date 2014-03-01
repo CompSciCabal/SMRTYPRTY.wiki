@@ -33,25 +33,35 @@ Events:  (1, A, 1), (1, B, 1)
 State:  (A -> 0,  B -> 0, C -> 1, D -> 0 )```
 
 We process the first event and A turns to 1, this triggers the and gate and updates based on the current A and C values, so we insert an event to change D to 1 at time 4 (1 plus delay 3).  We still have events at time 1 so we don't tick the clock forward yet.
-Time 1:
+
+```Time 1:
      Events: (1, B, 1), (4, D, 1)
-     State: (1, 0, 1, 0)
+     State: (1, 0, 1, 0)```
+
 We process the next event and change B to 1.  This triggers the inverter and we schedule a new event for C to change to 0 at time 2 since the inverter delay is 1.  This is then the newest event so we can tick forward to time 2.
-Time 2:
+
+```Time 2:
     Events: (2, C, 0), (4, D, 1)
-    State: (1, 1, 1, 0)
+    State: (1, 1, 1, 0)```
+
 Applying the next event we change C to 0, and trigger the and to update, this sees A as 1 but now C is zero, so we schedule D to change to zero at time 5.
-Time 4: 
+
+```Time 4: 
      Events: (4, D, 1), (5, D, 0)
-     State: (1, 1, 0, 0)
+     State: (1, 1, 0, 0)```
+
 Apply the next event and update D,
-Time 4: 
+
+```Time 4: 
      Events: (5, D, 0)
-     State: (1, 1, 0, 1)
+     State: (1, 1, 0, 1)```
+
 Now apply the last one and update the global clock again,
-Time 5: 
+
+```Time 5: 
      Events: 
-     State: (1, 1, 0, 0)
+     State: (1, 1, 0, 0)```
+
 This shows how in the process of arriving at the final state, there can be possibly unexpected intermediate states, I.e. D=1 for only one time unit.  Also it's difficult to do the event processing in parallel, for instance in the second time 1 state you can't process the turn D to 1 event and tick the clock forward to time 4 until after the turn B to 1 event is processed.  It doesn't really make sense conceptually to do so, on the other hand you can process events at the same time in parallel.
 
 Page 505, now our digital circuit representation takes on the role of language, referring back to section 1.1 is instructive, but also somehow confusing.  It means with a few routines in our current language we have created another language, and then it makes you think back, what were we tacitly accepting as givens at the outset?  If I was taking ECE 115 we would learn this higher level language first, similarly we simply accepted that we have functions, numbers, symbols, and types.  For programmers the syntax of those constructs forms the language, but where does it start?
