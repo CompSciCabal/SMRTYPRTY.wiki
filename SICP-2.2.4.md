@@ -23,6 +23,7 @@ Nice slides: http://cs.wellesley.edu/~cs111/notes/lectures/07_picture_world_intr
 
 I ended up writing my own [implementation of `draw-line`](https://github.com/CompSciCabal/SMRTYPRTY/blob/master/sicp/chapter-2.2/inaimathi-2.2.4.scm#L284-L315) to get SVG output, which reveals bugs in my exercise code. Anyone got an eye to spare for a quick check? (If you do, note that parts marked "given" are pulled out of the book, so you theoretically don't need to look at them).
 
+Note re: dynamic scoping for `draw-line` - a reasonable approach to the "dynamic scoping" problem you identified would be to rewrite the `painter`, `segments->painter`, etc. hierarchy to accept the `draw-line` function as a parameter.  If you wanted more generality, you could take an OOP approach and pass a `drawer` object that accepts the message `'draw-line`, which dispatches to its own `draw-line` implementation.  (Hooray for [duck typing](https://en.wikipedia.org/wiki/Duck_typing)!)
 
 ## weekly recap message
 
