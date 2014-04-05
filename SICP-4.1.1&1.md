@@ -1,1 +1,6 @@
-PUT STUFF HERE!
+## This week: Metacircular Whatsits!
+
+### Moderator notes 
+
+
+### Recap
