@@ -24,6 +24,7 @@ Format is
 * Mar 21: [Infinite Streams](SICP-3.5.1&2) (3.5.1 & 3.5.2) [24 & 13]
 * Mar 28: [Exploiting the Stream Paradigm](SICP-3.5.3) (3.5.3) [17 & 14]
 * Apr 04: [Streams and Delayed Evaluation](SICP-3.5.4&5) (3.5.4 & 3.5.5) [17 & 6]
+* Apr 11: [Metacircular Doohickeys](SICP-4.1.1&1) (4.1.1 & 4.1.2) [14 & 8]
 
 
 Notes for future implementors: 
