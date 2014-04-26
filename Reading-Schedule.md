@@ -27,6 +27,7 @@ Format is
 * Apr 11: [Metacircular Doohickeys](SICP-4.1.1&1) (4.1.1 & 4.1.2) [14 & 8]
 * Apr 18: Good Friday to you! 
 * Apr 25: [Evaluators are Programs Too](SICP-4.1.3&4&5&6&7) (4.1.3 & 4.1.4 & 4.1.5 & 4.1.6 & 4.1.7) [???]
+* May 02: [Evaluators are Programs Too](SICP-4.1.3&4&5&6&7) (4.1.3 & 4.1.4 & 4.1.5 & 4.1.6 & 4.1.7) REDUX!
 
 
 Notes for future implementors: 
