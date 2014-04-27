@@ -19,6 +19,7 @@ We built a semaphore out of a list of mutexes and a queue, and then built anothe
 ### Links
 
 * http://en.wikipedia.org/wiki/Ladder_paradox
+* "Time, Clocks, and the Ordering of Events in a Distributed System" - Leslie Lamport: http://www.stanford.edu/class/cs240/readings/lamport.pdf (a suggested reading from someone on IRC)
 
 From before:
 * http://clojure.org/state
