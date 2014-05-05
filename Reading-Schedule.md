@@ -28,6 +28,7 @@ Format is
 * Apr 18: Good Friday to you! 
 * Apr 25: [Evaluators are Programs Too](SICP-4.1.3&4&5&6&7) (4.1.3 & 4.1.4 & 4.1.5 & 4.1.6 & 4.1.7) [???]
 * May 02: [Evaluators are Programs Too](SICP-4.1.3&4&5&6&7) (4.1.3 & 4.1.4 & 4.1.5 & 4.1.6 & 4.1.7) REDUX!
+* May 09: [Lazy Evaluators Need Motivation](SICP-4.2.1&2) (4.2.1 & 4.2.2) [???] <--- meeting at sudforno.com due to Bit Bazaar
 
 
 Notes for future implementors: 
