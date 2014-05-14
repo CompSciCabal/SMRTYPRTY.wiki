@@ -1,3 +1,3 @@
-## This week: Streams and Delayed Evaluation!
+## This week: Metacircular Doohickeys!
 
 ### Moderator notes 
