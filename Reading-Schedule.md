@@ -30,7 +30,7 @@ Format is
 * May 02: [Evaluators are Programs Too](SICP-4.1.3&4&5&6&7) (4.1.3 & 4.1.4 & 4.1.5 & 4.1.6 & 4.1.7) REDUX!
 * May 09: [Lazy Evaluators Need Motivation](SICP-4.2.1&2) (4.2.1 & 4.2.2) [???] <--- meeting at sudforno.com due to Bit Bazaar
 * May 16: [Lazy Streams Wend Cross Dales](SICP-4.2.3) (4.2.3) [???]
-* May 23: [Non-deterministic Computing Exclamation Point](SICP-4.3.1+4.3.2:1/2) (4.3.1, first half of 4.3.2) 
+* May 23: [Non-deterministic Computing Exclamation Point](SICP-4.3.1+4.3.2-1/2) (4.3.1, first half of 4.3.2)  [Scott]
 
 Notes for future implementors: 
 
