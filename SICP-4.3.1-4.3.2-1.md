@@ -1,0 +1,1 @@
+The 1975 Sussman and Stallman paper cited in footnote 47 is [here](http://18.7.29.232/bitstream/handle/1721.1/5803/AIM-328.pdf?sequence=4)
