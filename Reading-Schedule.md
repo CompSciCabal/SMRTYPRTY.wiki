@@ -31,6 +31,8 @@ Format is
 * May 09: [Lazy Evaluators Need Motivation](SICP-4.2.1&2) (4.2.1 & 4.2.2) [???] <--- meeting at sudforno.com due to Bit Bazaar
 * May 16: [Lazy Streams Wend Cross Dales](SICP-4.2.3) (4.2.3) [???]
 * May 23: [Non-deterministic Computing Exclamation Point](SICP-4.3.1+4.3.2-1/2) (4.3.1, first half of 4.3.2)  [Scott]
+* May 30: [Implementing Amb](SICP-4.3.2.5+4.3.3) (remainder of 4.3)
+
 
 Notes for future implementors: 
 
