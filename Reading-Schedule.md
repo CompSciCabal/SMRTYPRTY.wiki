@@ -37,8 +37,8 @@ Format is
 * Jun 20: 4.4.2, 4.4.3 (again)
 * Jun 27: Week off!
 * Jul 04: 4.4.4.1&2
-* Jul 04: 4.4.4.3&4
-* Jul 04: 4.4.4 recap and summer break party
+* Jul 11: 4.4.4.3&4
+* Jul 18: 4.4.4 recap and summer break party
 
 Notes for future implementors: 
 
