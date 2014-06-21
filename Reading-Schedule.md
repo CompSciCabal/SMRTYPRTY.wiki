@@ -34,6 +34,11 @@ Format is
 * May 30: [Implementing Amb](SICP-4.3.2.5+4.3.3) (remainder of 4.3)
 * Jun 06: 4.4.1
 * Jun 13: 4.4.2, 4.4.3
+* Jun 20: 4.4.2, 4.4.3 (again)
+* Jun 27: Week off!
+* Jul 04: 4.4.4.1&2
+* Jul 04: 4.4.4.3&4
+* Jul 04: 4.4.4 recap and summer break party
 
 Notes for future implementors: 
 
