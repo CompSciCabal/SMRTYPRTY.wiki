@@ -37,12 +37,7 @@ http://www.cpm.z80.de/small_c.html
 - Steele & Sussman: "Lambda: the Ultimate Imperative,"  
 - Steele & Sussman: "Lambda: the Ultimate Declarative."
 
-- http://icampustutor.csail.mit.edu/6.001-public/
-- http://www.neilvandyke.org/racket-sicp/
-- http://stackoverflow.com/questions/3597781/dr-racket-problems-with-sicp
-- http://mitpress.mit.edu/sicp/full-text/book/book.html
 - http://www.info.ucl.ac.be/~pvr/book.html
-
 - http://programmingpraxis.com/
 - Paradigms of Artificial Intelligence Programming
 
