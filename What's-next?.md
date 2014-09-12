@@ -67,13 +67,5 @@ http://www.cpm.z80.de/small_c.html
 - http://programming-musings.org/2006/03/28/a-haskell-bookshelf/
 - http://music.columbia.edu/cmc/musicandcomputers/chapter4/04_09.php
 
-- http://www.scs.ryerson.ca/~eharley/
-- http://sarg.ryerson.ca/dmason/
-- http://www.scs.ryerson.ca/~tmcinern/
-- http://web.cs.toronto.edu/people/faculty.htm
-- http://en.wikipedia.org/wiki/Department_of_Computer_Science_(University_of_Toronto)
-- http://en.wikipedia.org/wiki/Jos_Stam
-- http://www.cs.toronto.edu/~molloy/webpapers/papers.html
-
 - http://www.dreamsongs.com/Files/Incommensurability.pdf
 - http://www.eopl3.com
