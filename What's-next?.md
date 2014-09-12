@@ -1,3 +1,38 @@
+
+via Paul Tarvydas:
+
+Start with the D2 kit manual.  Read and understand how the JBUG monitor program works (how it sets breakpoints, etc).
+
+http://bitsavers.trailing-edge.com/pdf/motorola/6800/MEK6800D2.pdf
+
+This contains many nuggets of simplicity, bare metal and demystification about CPU operation.
+
+
+Then read the Fritz van der Wateren Lisp code (Leo has it).
+
+
+Then read McCarthy's original Lisp 1.5 manual
+
+http://www.softwarepreservation.org/projects/LISP/book/LISP%201.5%20Programmers%20Manual.pdf
+
+
+Then, a bag of stuff:
+
+Anatomy of Lisp, John R. Allen (you can actually implement and run the compiler he describes, after fixing a few bugs).
+http://www.amazon.com/Anatomy-Lisp-McGraw-Hill-computer-science/dp/007001115X/ref=sr_1_1?s=books&ie=UTF8&qid=1410284705&sr=1-1&keywords=anatomy+of+lisp
+
+Realistic Compiler Generation, Peter Lee (denotational semantics which emits scheme code).
+http://www.amazon.com/Realistic-Compiler-Generation-Foundations-Computing/dp/0262121417
+
+The Blue Book (esp. "the missing chapters" - how to implement smalltalk in smalltalk)
+http://stephane.ducasse.free.fr/FreeBooks/BlueBook/Bluebook.pdf
+
+Small-C
+http://www.cpm.z80.de/small_c.html
+
+
+from dann's notes:
+
 Steele & Sussman: 
 - "The Art of the Interpreter," 
 - "Lambda: the Ultimate Imperative,"  
