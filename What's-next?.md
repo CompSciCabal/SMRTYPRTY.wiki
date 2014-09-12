@@ -1,5 +1,4 @@
-
-via Paul Tarvydas:
+**via Paul Tarvydas:**
 
 Start with the D2 kit manual.  Read and understand how the JBUG monitor program works (how it sets breakpoints, etc).
 
@@ -31,7 +30,7 @@ Small-C
 http://www.cpm.z80.de/small_c.html
 
 
-from dann's notes:
+**from dann's notes:**
 
 Steele & Sussman: 
 - "The Art of the Interpreter," 
