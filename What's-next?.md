@@ -32,10 +32,10 @@ http://www.cpm.z80.de/small_c.html
 
 **from dann's notes:**
 
-Steele & Sussman: 
-- "The Art of the Interpreter," 
-- "Lambda: the Ultimate Imperative,"  
-- "Lambda: the Ultimate Declarative."
+
+- Steele & Sussman: "The Art of the Interpreter," 
+- Steele & Sussman: "Lambda: the Ultimate Imperative,"  
+- Steele & Sussman: "Lambda: the Ultimate Declarative."
 
 - http://icampustutor.csail.mit.edu/6.001-public/
 - http://www.neilvandyke.org/racket-sicp/
