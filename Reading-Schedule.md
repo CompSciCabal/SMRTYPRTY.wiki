@@ -39,7 +39,9 @@ Format is
 * Jul 04: 4.4.4.1&2
 * Jul 11: 4.4.4.3&4
 * Jul 18: 4.4.4 recap and summer break party
+
 ---- summer break ----
+
 * Sep 05: Chapter 5! Read 5 and 5.1 but not 5.1.1. Do do exercise 5.1.
 * Sep 12: 5.1.1-5.1.2
 * Sep 19: 5.1.3-5.1.5
