@@ -45,6 +45,8 @@ Format is
 * Sep 05: Chapter 5! Read 5 and 5.1 but not 5.1.1. Do do exercise 5.1.
 * Sep 12: 5.1.1-5.1.2
 * Sep 19: 5.1.3-5.1.5
+* Sep 26: 5.2.1
+
 
 Notes for future implementors: 
 
