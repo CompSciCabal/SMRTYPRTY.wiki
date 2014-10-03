@@ -46,6 +46,7 @@ Format is
 * Sep 12: 5.1.1-5.1.2
 * Sep 19: 5.1.3-5.1.5
 * Sep 26: 5.2.1
+* Oct 03: 5.2.*
 
 
 Notes for future implementors: 
