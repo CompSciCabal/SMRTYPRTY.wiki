@@ -7,8 +7,7 @@ http://bitsavers.trailing-edge.com/pdf/motorola/6800/MEK6800D2.pdf
 This contains many nuggets of simplicity, bare metal and demystification about CPU operation.
 
 
-Then read the Fritz van der Wateren Lisp code (Leo has it).
-
+Then read the Fritz van der Wateren Lisp code (available [here](https://github.com/Inaimathi/lisp-1.5-programmers-manual)).
 
 Then read McCarthy's original Lisp 1.5 manual
 
@@ -27,6 +26,8 @@ http://stephane.ducasse.free.fr/FreeBooks/BlueBook/Bluebook.pdf
 
 Small-C
 http://www.cpm.z80.de/small_c.html
+
+[Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/plai-2007-04-26.pdf)
 
 **Interesting Papers (for the potential between-books period)**
 
