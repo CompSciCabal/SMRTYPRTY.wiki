@@ -64,7 +64,7 @@ http://www.cpm.z80.de/small_c.html
 - http://matt.might.net/articles/books-papers-materials-for-graduate-students/
 
 - http://www.cs.ox.ac.uk/publications/books/fop/
-- http://programming-musings.org/2006/03/28/a-haskell-bookshelf/
+- http://programming-musings.org/2006/03/28/a-haskell-bookshelf/ (this 404s now)
 - http://music.columbia.edu/cmc/musicandcomputers/chapter4/04_09.php
 
 - http://www.dreamsongs.com/Files/Incommensurability.pdf
