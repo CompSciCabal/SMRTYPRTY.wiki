@@ -14,7 +14,6 @@ Then read McCarthy's original Lisp 1.5 manual
 
 http://www.softwarepreservation.org/projects/LISP/book/LISP%201.5%20Programmers%20Manual.pdf
 
-
 Then, a bag of stuff:
 
 Anatomy of Lisp, John R. Allen (you can actually implement and run the compiler he describes, after fixing a few bugs).
@@ -29,6 +28,11 @@ http://stephane.ducasse.free.fr/FreeBooks/BlueBook/Bluebook.pdf
 Small-C
 http://www.cpm.z80.de/small_c.html
 
+**Interesting Papers (for the potential between-books period)**
+
+- [Cardelli on type checking/inference](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
+- [Lamport on clocks and distributed systems](https://encrypted.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCkQFjAB&url=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Flamport%2Fpubs%2Ftime-clocks.pdf&ei=fdg6VJzvMIahyQTR-YCIDA&usg=AFQjCNGRqJtsBsTe-mI-5G00HkSyr81zaA&sig2=TuYrw-7ryDjte-1z_asNXA&bvm=bv.77161500,d.aWw)
+- [Canny on edge detection](http://www.csee.wvu.edu/~xinl/library/papers/comp/canny1986.pdf)
 
 **from dann's notes:**
 
