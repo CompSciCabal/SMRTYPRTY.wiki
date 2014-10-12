@@ -48,7 +48,7 @@ Format is
 * Sep 26: 5.2.1
 * Oct 03: 5.2.2
 * Oct 10: 5.2.3 & 5.2.4
-
+* Oct 17: 5.2.3 & 5.2.4 redux, plus all of 5.3
 
 Notes for future implementors: 
 
