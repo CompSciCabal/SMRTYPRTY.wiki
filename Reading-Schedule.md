@@ -50,6 +50,11 @@ Format is
 * Oct 10: 5.2.3 & 5.2.4
 * Oct 17: 5.2.3 & 5.2.4 redux, plus all of 5.3
 * Oct 24: 5.4. All of it. Seriously. Really. Or at least 5.4.1 and 5.4.2.
+* Oct 31: 5.4.3 & 5.4.4
+* Nov 07: 5.5.1 & 5.5.2
+* Nov 14: 5.5.3 & 5.5.4
+* Nov 21: 5.5.5 & 5.5.6
+* Nov 28: 5.5.7
 
 Notes for future implementors: 
 
