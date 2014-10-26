@@ -1,3 +1,6 @@
+Maybe something like this? 
+https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
+
 **via Paul Tarvydas:**
 
 Start with the D2 kit manual.  Read and understand how the JBUG monitor program works (how it sets breakpoints, etc).
