@@ -1,3 +1,5 @@
+http://www.buildyourownlisp.co
+
 Maybe something like this? 
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
