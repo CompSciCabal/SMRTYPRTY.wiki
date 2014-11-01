@@ -1,4 +1,4 @@
-http://www.buildyourownlisp.co
+http://www.buildyourownlisp.com
 
 Maybe something like this? 
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
