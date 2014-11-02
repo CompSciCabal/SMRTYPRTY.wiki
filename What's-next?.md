@@ -1,5 +1,9 @@
 Papers:
-http://bentnib.org/conservation-laws.pdf
+- http://bentnib.org/conservation-laws.pdf
+- http://cseweb.ucsd.edu/~russell/average.ps
+- http://www.cs.ox.ac.uk/jeremy.gibbons/publications/embedding.pdf
+- http://piumarta.com/software/cola/objmodel2.pdf
+
 
 Lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
