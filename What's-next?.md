@@ -1,7 +1,12 @@
-http://www.buildyourownlisp.com
+Papers:
+http://bentnib.org/conservation-laws.pdf
 
-Maybe something like this? 
-https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
+Lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
+
+Build-a-Lisp Books:
+C: http://www.buildyourownlisp.com
+ASM: https://github.com/Inaimathi/lisp-1.5-programmers-manual
+Haskell: http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
 
 **via Paul Tarvydas:**
 
