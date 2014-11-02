@@ -6,6 +6,7 @@ Lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview
 Build-a-Lisp Books:
 - C: http://www.buildyourownlisp.com
 - ASM: https://github.com/Inaimathi/lisp-1.5-programmers-manual
+- Python: http://norvig.com/lispy.html
 - Haskell: http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
 
 **via Paul Tarvydas:**
