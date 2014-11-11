@@ -1,1 +1,1 @@
-Put questions you would like answered here, and comments you'd like to make. Flag them with your name. Pick out your favorite sections. 
+Put questions you would like answered here, and comments you'd like to make. Flag them with your name. Pick out your favorite sections of the book, footnotes, that kind of thing.
