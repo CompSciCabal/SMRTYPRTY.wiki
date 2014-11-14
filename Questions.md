@@ -27,3 +27,15 @@ Seibel doesn't really bite here, but I'm wondering if you could talk at all abou
 
 - Why no demonstration of macros in the metacircular evaluator?
 - What should I read next?
+
+(Andrey)
+
+- Thoughts on the MIT switch from scheme to python in the introductory course? Has there been feedback from the results of that change?
+
+(Ian) 
+
+- Thoughts on Logo?
+
+(Dann)
+
+- The Scheme chip in Chapter 5 is interesting -- any stories about it? 
