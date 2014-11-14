@@ -39,3 +39,4 @@ Seibel doesn't really bite here, but I'm wondering if you could talk at all abou
 (Dann)
 
 - The Scheme chip in Chapter 5 is interesting -- any stories about it? 
+- Changing the meta-circular evaluator in Chapter 4 to highlight non-determinism, logic programming, and laziness is amazing. Where did that idea come from? How useful is that approach of modifying the evaluator in practical code -- is it mostly a pedagogical technique?
