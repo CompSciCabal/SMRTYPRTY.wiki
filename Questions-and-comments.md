@@ -22,3 +22,5 @@ Seibel doesn't really bite here, but I'm wondering if you could talk at all abou
 - Some of the sections seemed like they were intended to be explorations or thought provokers, amb evaluator, event driven digital signal simulation, constraint propagation, garbage collection, how did you decide what to include?
 - What's up with all the bank account examples?  I mean my father is a banker so I have an excuse, what's yours?
 - Where do you see the book today?
+- Why no demonstration of macros in the metacircular evaluator?
+- What should I read next?
