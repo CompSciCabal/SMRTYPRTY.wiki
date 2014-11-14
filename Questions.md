@@ -1,4 +1,4 @@
-Put questions you would like answered here, and comments you'd like to make. Flag them with your name. Pick out your favorite sections of the book, footnotes, that kind of thing.
+If you have questions for our conversation then list them here!
 
 
 (Patrick) As a graduate of an information "science" program, I was really struck by this quote from a 2011 interview you did with Peter Seibel:
