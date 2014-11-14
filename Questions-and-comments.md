@@ -11,3 +11,14 @@ Seibel: In the beginnings of computer science, it seems there were two ways it e
 Abelson: Right. And neither of those are where the important stuff is now. I think the interesting stuff is in this third area.
 
 Seibel doesn't really bite here, but I'm wondering if you could talk at all about this "interesting stuff" that is coming out of places like information schools, if your perspective on that has changed in the past 3 years, etc. 
+
+(scott)
+- How did you learn to program?  On what machines?
+- What was the reason for writing the original?  How did you get involved?
+- How did you decide to organize the book the way you did?
+ - Ch 1 and Ch 2 purely functional, then Ch 3 involves state and assignment and it's like a bomb drops  then Ch 4 is both theoretical and exploratory, and Ch 5 is super fiddly, and is actually closer to my experience of where most of my time actually goes.
+- What were the most major changes in emphasis over the time that this book was used to teach CS students?  
+- It was eye-opening how all programming models were presented as facets of the same thing in sicp, variations on a theme, however, that isn't the standard way to teach people programming today, even at university, why not?
+- Some of the sections seemed like they were intended to be explorations or thought provokers, amb evaluator, event driven digital signal simulation, constraint propagation, garbage collection, how did you decide what to include?
+- What's up with all the bank account examples?  I mean my father is a banker so I have an excuse, what's yours?
+- Where do you see the book today?
