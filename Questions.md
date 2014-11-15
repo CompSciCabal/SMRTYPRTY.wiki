@@ -25,7 +25,7 @@ Seibel doesn't really bite here, but I'm wondering if you could talk at all abou
 - What were the most major changes in emphasis over the time that this book was used to teach CS students?  
 - It was eye-opening how all programming models were presented as facets of the same thing in sicp, variations on a theme, however, that isn't the standard way to teach people programming today, even at university, why not?
 - Some of the sections seemed like they were intended to be explorations or thought provokers, amb evaluator, event driven digital signal simulation, constraint propagation, garbage collection, how did you decide what to include?
-- What's up with all the bank account examples?
+- What's up with all the bank account examples?  I mean my father is a banker so I have an excuse, what's yours?
 - Where do you see the book today?
 
 (Leo)
