@@ -3,6 +3,7 @@ Papers:
 - http://cseweb.ucsd.edu/~russell/average.ps
 - http://www.cs.ox.ac.uk/jeremy.gibbons/publications/embedding.pdf
 - http://piumarta.com/software/cola/objmodel2.pdf
+- http://pdf.aminer.org/000/929/764/garbage_collection_can_be_faster_than_stack_allocation.pdf
 
 
 Lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
