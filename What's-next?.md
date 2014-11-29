@@ -91,3 +91,10 @@ http://www.cpm.z80.de/small_c.html
 
 - http://www.dreamsongs.com/Files/Incommensurability.pdf
 - http://www.eopl3.com
+
+### Colin
+
+- [Advanced Persistent Threat Hacking](http://www.amazon.ca/dp/0071828362)
+- The Dragon Book
+- Paper on Post-Quantum/Lattice-based Cryptography?
+- Paper on Quantum Lambda Calculus
