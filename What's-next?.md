@@ -98,3 +98,11 @@ http://www.cpm.z80.de/small_c.html
 - The Dragon Book
 - Paper on Post-Quantum/Lattice-based Cryptography?
 - Paper on Quantum Lambda Calculus
+
+### Scott
+I am thinking of extracting a chapter or segment out of the following ones
+ - how to solve it - polya
+ - street fighting mathematics
+ - programming pearls
+ - art of computer programming, concrete mathematics
+ - Feynman lectures on physics (? Maybe too off topic, but they've been on my shelf for 5 years now :) )
