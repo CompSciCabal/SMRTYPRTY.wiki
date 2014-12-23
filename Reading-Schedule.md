@@ -1,3 +1,15 @@
+Next event: January 9, 2015
+
+* Jan 30: 
+* Jan 23:
+* Jan 16: 
+* Jan 09: Ideal Hash Trees ( http://lampwww.epfl.ch/papers/idealhashtrees.pdf ) 
+
+
+
+
+---------------- SICP ---------------------
+
 Format is
 `date: subject (section) [pages & exercises] {moderator} [footnotes]`
 
