@@ -8,7 +8,9 @@ Next event: January 9, 2015
 
 
 
----------------- SICP ---------------------
+---------------- HISTORICAL ---------------------
+
+Below is our entire SICP reading schedule, with links to the extant weekly recaps. We met every Friday from the fall of 2013 to the winter of 2014, with a few holiday breaks and a couple of months off in the summer. It was an intense and amazing journey, and one that changed everyone involved forever.
 
 Format is
 `date: subject (section) [pages & exercises] {moderator} [footnotes]`
@@ -51,9 +53,6 @@ Format is
 * Jul 04: 4.4.4.1&2
 * Jul 11: 4.4.4.3&4
 * Jul 18: 4.4.4 recap and summer break party
-
----- summer break ----
-
 * Sep 05: Chapter 5! Read 5 and 5.1 but not 5.1.1. Do do exercise 5.1.
 * Sep 12: 5.1.1-5.1.2
 * Sep 19: 5.1.3-5.1.5
