@@ -105,4 +105,5 @@ I am thinking of extracting a chapter or segment out of the following ones
  - street fighting mathematics
  - programming pearls
  - art of computer programming, concrete mathematics
+ - crypto course: http://www.cs.rit.edu/~ib/Classes/CS482-705_Winter10-11/index.html
  - Feynman lectures on physics (? Maybe too off topic, but they've been on my shelf for 5 years now :) )
