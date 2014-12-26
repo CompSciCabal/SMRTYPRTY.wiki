@@ -2,7 +2,7 @@ Next event: January 9, 2015
 
 * Jan 30: 
 * Jan 23:
-* Jan 16: 
+* Jan 16: Josephus Problem (concrete Mathematics Chapter 1.3, exercises 7, 15, 16, 20, 21, 23, 26; there is a bootleg PDF of concrete mathematics online, if morally opposed, I can scan the relevant pages and share them)
 * Jan 09: Ideal Hash Trees ( http://lampwww.epfl.ch/papers/idealhashtrees.pdf ) 
 
 
