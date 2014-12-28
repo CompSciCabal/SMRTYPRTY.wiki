@@ -109,3 +109,11 @@ I am thinking of extracting a chapter or segment out of the following ones
  - crypto course: http://www.cs.rit.edu/~ib/Classes/CS482-705_Winter10-11/index.html
  - cybernauts awake!  Seems to have interesting discussion of the ethical considerations of technology, a bit dated, but sometimes you just gotta have frames, http://www.starcourse.org/cybernauts/
  - Feynman lectures on physics (? Maybe too off topic, but they've been on my shelf for 5 years now :) )
+
+
+### yomna
+I don't know if I'm allowed to contribute, but I'm going to anyway.
+- An Introduction to Mathematical Cryptography by Silverstein ... this book explains everything from information theory to group theory to elliptic curves really, really well.
+- Visual Group Theory by Nathan Carter ... learn group theory the most intuitive way, using pictures!
+- GEB, so we can understand all the GEB jokes ~everywhere~
+- a book on practical cryptography?
