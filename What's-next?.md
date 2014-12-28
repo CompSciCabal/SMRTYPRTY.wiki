@@ -107,4 +107,5 @@ I am thinking of extracting a chapter or segment out of the following ones
  - art of computer programming, concrete mathematics
  - the real sieve of Eratosthenes http://www.cs.hmc.edu/~oneill/papers/Sieve-JFP.pdf
  - crypto course: http://www.cs.rit.edu/~ib/Classes/CS482-705_Winter10-11/index.html
+ - cybernauts awake!  Seems to have interesting discussion of the ethical considerations of technology, a bit dated, but sometimes you just gotta have frames, http://www.starcourse.org/cybernauts/
  - Feynman lectures on physics (? Maybe too off topic, but they've been on my shelf for 5 years now :) )
