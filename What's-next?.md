@@ -117,3 +117,16 @@ I don't know if I'm allowed to contribute, but I'm going to anyway.
 - Visual Group Theory by Nathan Carter ... learn group theory the most intuitive way, using pictures!
 - GEB, so we can understand all the GEB jokes ~everywhere~
 - a book on practical cryptography?
+
+### Andrey
+
+There are 4 books (used to be 5 :)) that I started and never finished. I'd like to finish them, but not sure if we'll have time and patience for that. Nonetheless, I'd mention them here:
+
+- CLRS
+- SICM
+- GEB
+- Feynman Lectures
+
+I also want to read Functional Differential Geometry, but SICM is a prerequisite for it.
+
+Other than that, any book on the edge of CS, Math, and/or Physics would be really interesting to me.
