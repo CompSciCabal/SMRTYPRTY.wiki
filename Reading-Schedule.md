@@ -1,12 +1,12 @@
 Next event: January 9, 2015
 
 * Jan 30: 
-* Jan 23: [Open, extensible object models](2015-01-23) :: [paper](http://piumarta.com/software/cola/objmodel2.pdf)
-* Jan 16: [Josephus Problem](2015-01-16)  
+* Jan 23: [Open, extensible object models](Open-extensible-object-models) :: [paper](http://piumarta.com/software/cola/objmodel2.pdf)
+* Jan 16: [Josephus Problem](Josephus-Problem)  
   *NOTE: This meeting is at Sud Forno instead of Bento Miso*  
   (Concrete Mathematics Chapter 1.3, exercises 7, 15, 16, 20, 21, 23, 26)  
   There is a bootleg PDF of concrete mathematics online, if morally opposed, I can scan the relevant pages and share them
-* Jan 09: [Ideal Hash Trees](2015-01-09) :: [paper](http://lampwww.epfl.ch/papers/idealhashtrees.pdf)
+* Jan 09: [Ideal Hash Trees](Ideal-Hash-Trees) :: [paper](http://lampwww.epfl.ch/papers/idealhashtrees.pdf)
 
 
 
