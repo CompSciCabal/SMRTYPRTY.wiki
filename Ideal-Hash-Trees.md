@@ -1,6 +1,4 @@
-**2015 Jan 9**
-
-## Recap message
+## Recap message for 2015 Jan 9
 
 Happy New Year!
 Welcome back everyone!
