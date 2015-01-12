@@ -1,97 +1,74 @@
-Papers:
-- http://bentnib.org/conservation-laws.pdf
-- http://cseweb.ucsd.edu/~russell/average.ps
-- http://www.cs.ox.ac.uk/jeremy.gibbons/publications/embedding.pdf
-- http://piumarta.com/software/cola/objmodel2.pdf
-- http://pdf.aminer.org/000/929/764/garbage_collection_can_be_faster_than_stack_allocation.pdf
-- http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf (Dann helped edit this one)
+Add your name to the list below with your ideas for papers and books. If someone else has already added it, please add it again -- we may use a frequency count as part of our decision strategy.
 
 
-Lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
+### Leo
 
-Build-a-Lisp Books:
-- C: http://www.buildyourownlisp.com
-- ASM: https://github.com/Inaimathi/lisp-1.5-programmers-manual
-- Python: http://norvig.com/lispy.html
-- Haskell: http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
-
-**via Paul Tarvydas:**
-
-Start with the D2 kit manual.  Read and understand how the JBUG monitor program works (how it sets breakpoints, etc).
-
-http://bitsavers.trailing-edge.com/pdf/motorola/6800/MEK6800D2.pdf
-
-This contains many nuggets of simplicity, bare metal and demystification about CPU operation.
-
-
-Then read the Fritz van der Wateren Lisp code (available [here](https://github.com/Inaimathi/lisp-1.5-programmers-manual)).
-
-Then read McCarthy's original Lisp 1.5 manual
-
-http://www.softwarepreservation.org/projects/LISP/book/LISP%201.5%20Programmers%20Manual.pdf
-
-Then, a bag of stuff:
-
-Anatomy of Lisp, John R. Allen (you can actually implement and run the compiler he describes, after fixing a few bugs).
-http://www.amazon.com/Anatomy-Lisp-McGraw-Hill-computer-science/dp/007001115X/ref=sr_1_1?s=books&ie=UTF8&qid=1410284705&sr=1-1&keywords=anatomy+of+lisp
-
-Realistic Compiler Generation, Peter Lee (denotational semantics which emits scheme code).
-http://www.amazon.com/Realistic-Compiler-Generation-Foundations-Computing/dp/0262121417
-
-The Blue Book (esp. "the missing chapters" - how to implement smalltalk in smalltalk)
-http://stephane.ducasse.free.fr/FreeBooks/BlueBook/Bluebook.pdf
-
-Small-C
-http://www.cpm.z80.de/small_c.html
-
-[Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/plai-2007-04-26.pdf)
-
-**Interesting Papers (for the potential between-books period)**
+**Interesting papers for the between-books period**
 
 - [Cardelli on type checking/inference](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - [Lamport on clocks and distributed systems](https://encrypted.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCkQFjAB&url=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Flamport%2Fpubs%2Ftime-clocks.pdf&ei=fdg6VJzvMIahyQTR-YCIDA&usg=AFQjCNGRqJtsBsTe-mI-5G00HkSyr81zaA&sig2=TuYrw-7ryDjte-1z_asNXA&bvm=bv.77161500,d.aWw)
 - [Canny on edge detection](http://www.csee.wvu.edu/~xinl/library/papers/comp/canny1986.pdf)
 - [Implementing deletion for Okasaki's Red/Black Trees](http://matt.might.net/articles/red-black-delete/) (not strictly speaking "a paper", but still interesting)
 
-**from dann's notes:**
+### dann
 
+The following are in no particular order.
 
+**papers**
 - Steele & Sussman: "The Art of the Interpreter," 
 - Steele & Sussman: "Lambda: the Ultimate Imperative,"  
 - Steele & Sussman: "Lambda: the Ultimate Declarative."
+- http://www.dreamsongs.com/Files/Incommensurability.pdf
+- https://www.cs.cmu.edu/~sleator/papers/another-persistence.pdf
+- http://www.cs.tau.ac.il/~haimk/papers/journal2.pdf
+- http://www.cs.utexas.edu/~ecprice/papers/confluent_swat.pdf
+- http://bentnib.org/conservation-laws.pdf
+- http://cseweb.ucsd.edu/~russell/average.ps
+- http://www.cs.ox.ac.uk/jeremy.gibbons/publications/embedding.pdf
+- http://piumarta.com/software/cola/objmodel2.pdf
+- http://pdf.aminer.org/000/929/764/garbage_collection_can_be_faster_than_stack_allocation.pdf
+- http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
 
+lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
+
+**books**
 - http://www.info.ucl.ac.be/~pvr/book.html
 - http://programmingpraxis.com/
-- Paradigms of Artificial Intelligence Programming
-
-- http://lispinsummerprojects.org/LearningLisp
-- http://cstheory.stackexchange.com/questions/189/algorithms-from-the-book
-- http://www.cis.upenn.edu/~bcpierce/courses/670Fall04/GreatWorksInPL.shtml
 - http://norvig.com/paip.html
 - http://jonathan.tang.name/files/scheme_in_48/tutorial/overview.html
 - http://i.stanford.edu/~ullman/focs.html
-- http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
-- http://norvig.com/lispy.html
-- http://www.ccs.neu.edu/home/dherman/research/tutorials/monads-for-schemers.txt
-- https://groups.google.com/d/msg/pdxfunc/W83dpzc1tsc/nTLM5RJr_JQJ
 - http://adam.chlipala.net/cpdt/cpdt.pdf
 - http://www.cis.upenn.edu/~bcpierce/sf/
-
+- http://www.cs.ox.ac.uk/publications/books/fop/
+- http://www.eopl3.com
+- http://www.designinganalogchips.com/_count/designinganalogchips.pdf
+- http://www.ibiblio.org/kuphaldt/electricCircuits/
 - Programming Pearls
 - Pearls of Functional Programming
-
-- little schemer -> htdp -> sicp -> write yourself a scheme -> real world haskell -> CTM -> Types and Programming Languages -> okasaki -> Introduction to Algorithms -> PAIP -> FOP -> CLRS
-
 - Udi Manber's Introduction to Algorithms
 
+**build-a-lisp books**
+- C: http://www.buildyourownlisp.com
+- ASM: https://github.com/Inaimathi/lisp-1.5-programmers-manual
+- Python: http://norvig.com/lispy.html
+- Haskell: http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
+
+**book lists**
+- https://github.com/prakhar1989/awesome-courses
+- http://www.cis.upenn.edu/~bcpierce/courses/670Fall04/GreatWorksInPL.shtml
 - http://matt.might.net/articles/books-papers-materials-for-graduate-students/
-
-- http://www.cs.ox.ac.uk/publications/books/fop/
 - http://programming-musings.org/2006/03/28/a-haskell-bookshelf/ (this 404s now)
-- http://music.columbia.edu/cmc/musicandcomputers/chapter4/04_09.php
+- little schemer -> htdp -> sicp -> write yourself a scheme -> real world haskell -> CTM -> TaPL -> okasaki -> Introduction to Algorithms -> PAIP -> FOP -> CLRS
 
-- http://www.dreamsongs.com/Files/Incommensurability.pdf
-- http://www.eopl3.com
+**other**
+- http://lispinsummerprojects.org/LearningLisp
+- http://cstheory.stackexchange.com/questions/189/algorithms-from-the-book
+- http://www.ccs.neu.edu/home/dherman/research/tutorials/monads-for-schemers.txt
+- https://groups.google.com/d/msg/pdxfunc/W83dpzc1tsc/nTLM5RJr_JQJ
+- http://music.columbia.edu/cmc/musicandcomputers/chapter4/04_09.php
+- [CLRS Video Lectures](https://www.youtube.com/watch?v=JPyuH4qXLZ0&list=PLdjdVU8p6uLrowreTAA8UyucdzKoayLmt&index=1)
+- [polyeuler](https://github.com/lgastako/polyeuler)
+
 
 ### Colin
 
@@ -99,6 +76,7 @@ http://www.cpm.z80.de/small_c.html
 - The Dragon Book
 - Paper on Post-Quantum/Lattice-based Cryptography?
 - Paper on Quantum Lambda Calculus
+
 
 ### Scott
 I am thinking of extracting a chapter or segment out of the following ones
@@ -131,3 +109,35 @@ There are 4 books (used to be 5 :)) that I started and never finished. I'd like 
 I also want to read Functional Differential Geometry, but SICM is a prerequisite for it.
 
 Other than that, any book on the edge of CS, Math, and/or Physics would be really interesting to me.
+
+
+### Paul Tarvydas
+
+Start with the D2 kit manual.  Read and understand how the JBUG monitor program works (how it sets breakpoints, etc).
+
+http://bitsavers.trailing-edge.com/pdf/motorola/6800/MEK6800D2.pdf
+
+This contains many nuggets of simplicity, bare metal and demystification about CPU operation.
+
+
+Then read the Fritz van der Wateren Lisp code (available [here](https://github.com/Inaimathi/lisp-1.5-programmers-manual)).
+
+Then read McCarthy's original Lisp 1.5 manual
+
+http://www.softwarepreservation.org/projects/LISP/book/LISP%201.5%20Programmers%20Manual.pdf
+
+Then, a bag of stuff:
+
+Anatomy of Lisp, John R. Allen (you can actually implement and run the compiler he describes, after fixing a few bugs).
+http://www.amazon.com/Anatomy-Lisp-McGraw-Hill-computer-science/dp/007001115X/ref=sr_1_1?s=books&ie=UTF8&qid=1410284705&sr=1-1&keywords=anatomy+of+lisp
+
+Realistic Compiler Generation, Peter Lee (denotational semantics which emits scheme code).
+http://www.amazon.com/Realistic-Compiler-Generation-Foundations-Computing/dp/0262121417
+
+The Blue Book (esp. "the missing chapters" - how to implement smalltalk in smalltalk)
+http://stephane.ducasse.free.fr/FreeBooks/BlueBook/Bluebook.pdf
+
+Small-C
+http://www.cpm.z80.de/small_c.html
+
+[Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/plai-2007-04-26.pdf)
