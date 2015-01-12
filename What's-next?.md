@@ -15,6 +15,7 @@ Add your name to the list below with your ideas for papers and books. If someone
 The following are in no particular order.
 
 **papers**
+- [Session Types](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=69E5B5006CDFA36D21D7BC24381E642D?doi=10.1.1.212.5293&rep=rep1&type=pdf)
 - Steele & Sussman: "The Art of the Interpreter," 
 - Steele & Sussman: "Lambda: the Ultimate Imperative,"  
 - Steele & Sussman: "Lambda: the Ultimate Declarative."
