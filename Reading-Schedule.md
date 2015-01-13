@@ -69,7 +69,7 @@ Format is
 * Nov 14: 5.5.3 & 5.5.4
 * Nov 21: 5.5.5 & 5.5.6
 * Nov 28: 5.5.7
-* Dec 05: SICP REVIEW PARTY!!!
+* Dec 05: [SICP REVIEW PARTY!!!](SICP Review Party!)
 
 Notes for future implementors: 
 
