@@ -14,6 +14,12 @@ Add your name to the list below with your ideas for papers and books. If someone
 
 The following are in no particular order.
 
+**list of papers**
+http://homes.soic.indiana.edu/classes/spring2015/csci/b629-samth/papers.html
+
+**how to read lots of papers**
+https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
+
 **papers**
 - [Session Types](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=69E5B5006CDFA36D21D7BC24381E642D?doi=10.1.1.212.5293&rep=rep1&type=pdf)
 - Steele & Sussman: "The Art of the Interpreter," 
@@ -29,8 +35,6 @@ The following are in no particular order.
 - http://piumarta.com/software/cola/objmodel2.pdf
 - http://pdf.aminer.org/000/929/764/garbage_collection_can_be_faster_than_stack_allocation.pdf
 - http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
-
-lotsa papers: https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
 **books**
 - http://www.info.ucl.ac.be/~pvr/book.html
