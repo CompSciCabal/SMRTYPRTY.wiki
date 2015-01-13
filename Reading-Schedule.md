@@ -68,7 +68,7 @@ Format is
 * Nov 07: 5.5.1 & 5.5.2
 * Nov 14: 5.5.3 & 5.5.4
 * Nov 21: 5.5.5 & 5.5.6
-* Nov 28: 5.5.7
+* Nov 28: [SICP The Final Chapter!](SICP The End)
 * Dec 05: [SICP REVIEW PARTY!!!](SICP Review Party!)
 
 Notes for future implementors: 
