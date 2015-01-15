@@ -15,7 +15,10 @@ Add your name to the list below with your ideas for papers and books. If someone
 The following are in no particular order.
 
 **list of papers**
-http://homes.soic.indiana.edu/classes/spring2015/csci/b629-samth/papers.html
+- http://homes.soic.indiana.edu/classes/spring2015/csci/b629-samth/papers.html
+- http://popl.mpi-sws.org/2015/popl-toc.html
+- http://www.cis.upenn.edu/~bcpierce/courses/670Fall04/GreatWorksInPL.shtml
+
 
 **how to read lots of papers**
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
@@ -37,6 +40,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
 
 **books**
+- http://www.gp-field-guide.org.uk
 - http://www.info.ucl.ac.be/~pvr/book.html
 - http://programmingpraxis.com/
 - http://norvig.com/paip.html
@@ -60,9 +64,8 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
 **book lists**
 - https://github.com/prakhar1989/awesome-courses
-- http://www.cis.upenn.edu/~bcpierce/courses/670Fall04/GreatWorksInPL.shtml
 - http://matt.might.net/articles/books-papers-materials-for-graduate-students/
-- http://programming-musings.org/2006/03/28/a-haskell-bookshelf/ (this 404s now)
+- https://jaortega.wordpress.com/2006/03/28/a-haskell-bookshelf/
 - little schemer -> htdp -> sicp -> write yourself a scheme -> real world haskell -> CTM -> TaPL -> okasaki -> Introduction to Algorithms -> PAIP -> FOP -> CLRS
 
 **other**
