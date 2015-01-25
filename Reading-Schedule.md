@@ -1,6 +1,6 @@
 Next event: January 9, 2015
 
-* Jan 30: 
+* Jan 30: Chris Strachey, [Fundamental Concepts in Programming Languages](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf)
 * Jan 23: [Open, extensible object models](Open-extensible-object-models) :: [paper](http://piumarta.com/software/cola/objmodel2.pdf)
 * Jan 16: [Josephus Problem](Josephus-Problem)  
   *NOTE: This meeting is at Sud Forno instead of Bento Miso*  
