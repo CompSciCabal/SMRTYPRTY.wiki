@@ -24,6 +24,9 @@ The following are in no particular order.
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
 **papers**
+- [Logic, per Martin-Löf](http://www.pps.univ-paris-diderot.fr/~saurin/Enseignement/LMFI/articles/Martin-Lof83.pdf)
+- [Composable and Compilable Macros, M Flatt](https://www.cs.utah.edu/plt/publications/macromod.pdf)
+- [Hasochism](https://personal.cis.strath.ac.uk/conor.mcbride/pub/hasochism.pdf)
 - [Session Types](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=69E5B5006CDFA36D21D7BC24381E642D?doi=10.1.1.212.5293&rep=rep1&type=pdf)
 - Steele & Sussman: "The Art of the Interpreter," 
 - Steele & Sussman: "Lambda: the Ultimate Imperative,"  
