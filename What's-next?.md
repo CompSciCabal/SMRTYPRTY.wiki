@@ -15,6 +15,7 @@ Add your name to the list below with your ideas for papers and books. If someone
 The following are in no particular order.
 
 **list of papers**
+- https://github.com/owainlewis/awesome-artificial-intelligence
 - http://homes.soic.indiana.edu/classes/spring2015/csci/b629-samth/papers.html
 - http://popl.mpi-sws.org/2015/popl-toc.html
 - http://www.cis.upenn.edu/~bcpierce/courses/670Fall04/GreatWorksInPL.shtml
