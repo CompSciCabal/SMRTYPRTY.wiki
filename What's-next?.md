@@ -44,6 +44,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
 
 **books**
+- https://github.com/fogus/me/blob/master/www/books/concatenative.org
 - http://www.gp-field-guide.org.uk
 - http://www.info.ucl.ac.be/~pvr/book.html
 - http://programmingpraxis.com/
