@@ -10,6 +10,9 @@ Add your name to the list below with your ideas for papers and books. If someone
 - [Canny on edge detection](http://www.csee.wvu.edu/~xinl/library/papers/comp/canny1986.pdf)
 - [Implementing deletion for Okasaki's Red/Black Trees](http://matt.might.net/articles/red-black-delete/) (not strictly speaking "a paper", but still interesting)
 
+**Books of Interest**
+- [Interconnections](http://www.amazon.com/Interconnections-Bridges-Switches-Internetworking-Protocols/dp/0201634481)
+
 ### dann
 
 The following are in no particular order.
