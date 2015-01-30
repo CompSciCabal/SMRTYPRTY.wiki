@@ -1,17 +1,22 @@
-Next event: January 9, 2015
 
-* Jan 30: Christopher Strachey, [Fundamental Concepts in Programming Languages](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf)
-* Jan 23: [Open, extensible object models](Open-extensible-object-models) :: [paper](http://piumarta.com/software/cola/objmodel2.pdf)
-* Jan 16: [Josephus Problem](Josephus-Problem)  
-  *NOTE: This meeting is at Sud Forno instead of Bento Miso*  
-  (Concrete Mathematics Chapter 1.3, exercises 7, 15, 16, 20, 21, 23, 26)  
-  There is a bootleg PDF of concrete mathematics online, if morally opposed, I can scan the relevant pages and share them
-* Jan 09: [Ideal Hash Trees](Ideal-Hash-Trees) :: [paper](http://lampwww.epfl.ch/papers/idealhashtrees.pdf)
+**February is National Memory Management Month!**
+
+* Feb 27: Show & Tell!
+* Feb 20: [Bacon et al: A Unified Theory of Garbage Collection](Bacon-Collector) :: [pdf](http://researcher.watson.ibm.com/researcher/files/us-bacon/Bacon04Unified.pdf) [Dann]
+* Feb 13: [Wilson: Uniprocessor GC Techniques, part 2](Uniprocessor-GC-Techniques-1) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Section 4, Chris]
+* Feb 6: [Wilson: Uniprocessor GC Techniques, part 1](Uniprocessor-GC-Techniques-2) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Sections 1 & 2, Leo]
+
+**January potpourri**
+
+* Jan 30: [Strachey: Fundamental Concepts in Programming Languages](Fundamental-Concepts-in-Programming-Languages) :: [pdf](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf) [Ben]
+* Jan 23: [Piumarta & Warth: Open, extensible object models](Open-extensible-object-models) :: [pdf](http://piumarta.com/software/cola/objmodel2.pdf) [Leo]
+* Jan 16: [Graham & Knuth: Josephus Problem](Josephus-Problem) [Scott]
+* Jan 09: [Bagwell: Ideal Hash Trees](Ideal-Hash-Trees) :: [pdf](http://lampwww.epfl.ch/papers/idealhashtrees.pdf) [Dann]
 
 
 
 
----------------- HISTORICAL ---------------------
+**---------------- HISTORICAL ---------------------**
 
 Below is our entire SICP reading schedule, with links to the extant weekly recaps. We met every Friday from the fall of 2013 to the winter of 2014, with a few holiday breaks and a couple of months off in the summer. It was an intense and amazing journey, and one that changed everyone involved forever.
 
