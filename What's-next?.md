@@ -28,6 +28,7 @@ The following are in no particular order.
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
 **papers**
+- [Compiling with Continuations, Continued](http://research.microsoft.com/pubs/64044/compilingwithcontinuationscontinued.pdf)
 - [Logic, per Martin-Löf](http://www.pps.univ-paris-diderot.fr/~saurin/Enseignement/LMFI/articles/Martin-Lof83.pdf)
 - [Composable and Compilable Macros, M Flatt](https://www.cs.utah.edu/plt/publications/macromod.pdf)
 - [Hasochism](https://personal.cis.strath.ac.uk/conor.mcbride/pub/hasochism.pdf)
@@ -47,7 +48,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
 
 **books**
-- https://github.com/fogus/me/blob/master/www/books/concatenative.org
+- [Compiling with Continuations](http://www.amazon.com/gp/product/052103311X)
 - http://www.gp-field-guide.org.uk
 - http://www.info.ucl.ac.be/~pvr/book.html
 - http://programmingpraxis.com/
@@ -71,6 +72,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - Haskell: http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours
 
 **book lists**
+- https://github.com/fogus/me/blob/master/www/books/concatenative.org
 - https://github.com/prakhar1989/awesome-courses
 - http://matt.might.net/articles/books-papers-materials-for-graduate-students/
 - https://jaortega.wordpress.com/2006/03/28/a-haskell-bookshelf/
