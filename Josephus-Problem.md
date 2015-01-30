@@ -1,5 +1,3 @@
-[Editor's note: The reading for this meeting was from Knuth & Graham's "Concrete Mathematics", Chapter 1.3, exercises 7, 15, 16, 20, 21, 23, and 26.]
-
 Friday night was the exciting round 2 of Cabal for 2015 on the second floor of Sud Forno.  We ventured forth, coloured pens in hand, into the realm of mathematical problem solving and the Josephus problem from Chapter 1.3 of Concrete Mathematics.  Inspired by the getting your hands dirty approach taken in the text, we worked through the problem together, tackling a few different variations and related ideas with varying degrees of success, and enjoying ourselves and learning a few things in the process.
 
 Next Friday January 23 we will back at Bento Miso and Leo will be moderating the discussion of the paper "Open, extensible object models" (http://piumarta.com/software/cola/objmodel2.pdf).
@@ -12,3 +10,5 @@ One thing we noticed about the text, was that after introducing the every 3rd pe
 
 Until next time,
 Scott
+
+[Editor's note: The reading for this meeting was from Knuth & Graham's "Concrete Mathematics", Chapter 1.3, exercises 7, 15, 16, 20, 21, 23, and 26.]
