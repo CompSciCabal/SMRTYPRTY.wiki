@@ -161,4 +161,8 @@ http://www.cpm.z80.de/small_c.html
 
 ### Ben
 
+I'll restrict myself to exactly three choices:
+
 - Harper, [Practical foundations for programming languages, 2nd ed.](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
+- Goldreich, Computational Complexity: A Conceptual Perspective
+- Miller and Nadathur, Programming with Higher-Order Logic
