@@ -1,6 +1,5 @@
 Add your name to the list below with your ideas for papers and books. If someone else has already added it, please add it again -- we may use a frequency count as part of our decision strategy.
 
-
 ### Leo
 
 **Interesting papers for the between-books period**
@@ -159,3 +158,7 @@ Small-C
 http://www.cpm.z80.de/small_c.html
 
 [Programming Languages: Application and Interpretation](http://cs.brown.edu/~sk/Publications/Books/ProgLangs/2007-04-26/plai-2007-04-26.pdf)
+
+### Ben
+
+- Harper, [Practical foundations for programming languages, 2nd ed.](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
