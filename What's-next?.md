@@ -172,8 +172,10 @@ Some stuff for {typed, staged} metaprogramming:
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
 
-For books, I'll restrict myself to exactly three choices:
+For books, I'll restrict myself to exactly five choices:
 
 - Harper, [Practical foundations for programming languages, 2nd ed.](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
+- Nordström, Petersson, and Smith, [Programming in Martin-Löf's Type Theory](http://www.cse.chalmers.se/research/group/logic/book/book.pdf)
 - Goldreich, Computational Complexity: A Conceptual Perspective
 - Miller and Nadathur, Programming with Higher-Order Logic
+- Appel, Modern Compiler Implementation in ML
