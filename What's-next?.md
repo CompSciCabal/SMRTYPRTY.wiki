@@ -161,7 +161,18 @@ http://www.cpm.z80.de/small_c.html
 
 ### Ben
 
-I'll restrict myself to exactly three choices:
+Some stuff for ML:
+
+- Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml use, semantics, and implementation)
+- Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
+
+Some stuff for {typed, staged} metaprogramming:
+
+- Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
+- Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
+- Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
+
+For books, I'll restrict myself to exactly three choices:
 
 - Harper, [Practical foundations for programming languages, 2nd ed.](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
 - Goldreich, Computational Complexity: A Conceptual Perspective
