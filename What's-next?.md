@@ -27,6 +27,7 @@ The following are in no particular order.
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 
 **papers**
+- [Herman: A Theory of Typed Hygienic Macros](http://www.ccs.neu.edu/home/dherman/research/papers/dissertation.pdf)
 - [Compiling with Continuations, Continued](http://research.microsoft.com/pubs/64044/compilingwithcontinuationscontinued.pdf)
 - [Logic, per Martin-Löf](http://www.pps.univ-paris-diderot.fr/~saurin/Enseignement/LMFI/articles/Martin-Lof83.pdf)
 - [Composable and Compilable Macros, M Flatt](https://www.cs.utah.edu/plt/publications/macromod.pdf)
