@@ -3,8 +3,8 @@
 
 * Feb 27: Show & Tell!
 * Feb 20: [Bacon et al: A Unified Theory of Garbage Collection](Bacon-Collector) :: [pdf](http://researcher.watson.ibm.com/researcher/files/us-bacon/Bacon04Unified.pdf) [Dann]
-* Feb 13: [Wilson: Uniprocessor GC Techniques, part 2](Uniprocessor-GC-Techniques-1) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Section 4, Chris]
-* Feb 6: [Wilson: Uniprocessor GC Techniques, part 1](Uniprocessor-GC-Techniques-2) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Sections 1 & 2, Leo]
+* Feb 13: [Wilson: Uniprocessor GC Techniques, part 2](Uniprocessor-GC-Techniques-2) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Section 4, Chris]
+* Feb 6: [Wilson: Uniprocessor GC Techniques, part 1](Uniprocessor-GC-Techniques-1) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Sections 1 & 2, Leo]
 
 **January potpourri**
 
