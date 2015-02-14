@@ -2,16 +2,16 @@
 **February is National Memory Management Month!**
 
 * Feb 27: Show & Tell!
-* Feb 20: [Bacon et al: A Unified Theory of Garbage Collection](Paper-Bacon-Collector) :: [pdf](http://researcher.watson.ibm.com/researcher/files/us-bacon/Bacon04Unified.pdf) [Dann]
-* Feb 13: [Wilson: Uniprocessor GC Techniques, part 2](Paper-Uniprocessor-GC-Techniques-2) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Section 4, Chris]
-* Feb 6: [Wilson: Uniprocessor GC Techniques, part 1](Paper-Uniprocessor-GC-Techniques-1) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Sections 1 & 2, Leo]
+* Feb 20: [Bacon et al: A Unified Theory of Garbage Collection](Paper:-Bacon-Collector) :: [pdf](http://researcher.watson.ibm.com/researcher/files/us-bacon/Bacon04Unified.pdf) [Dann]
+* Feb 13: [Wilson: Uniprocessor GC Techniques, part 2](Paper:-Uniprocessor-GC-Techniques-2) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Section 4, Chris]
+* Feb 6: [Wilson: Uniprocessor GC Techniques, part 1](Paper:-Uniprocessor-GC-Techniques-1) :: [pdf](http://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf) [Sections 1 & 2, Leo]
 
 **January potpourri**
 
-* Jan 30: [Strachey: Fundamental Concepts in Programming Languages](Paper-Fundamental-Concepts-in-Programming-Languages) :: [pdf](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf) [Ben]
-* Jan 23: [Piumarta & Warth: Open, extensible object models](Paper-Open-extensible-object-models) :: [pdf](http://piumarta.com/software/cola/objmodel2.pdf) [Leo]
-* Jan 16: [Graham & Knuth: Josephus Problem](Paper-Josephus-Problem) [Scott]
-* Jan 09: [Bagwell: Ideal Hash Trees](Paper-Ideal-Hash-Trees) :: [pdf](http://lampwww.epfl.ch/papers/idealhashtrees.pdf) [Dann]
+* Jan 30: [Strachey: Fundamental Concepts in Programming Languages](Paper:-Fundamental-Concepts-in-Programming-Languages) :: [pdf](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf) [Ben]
+* Jan 23: [Piumarta & Warth: Open, extensible object models](Paper:-Open-extensible-object-models) :: [pdf](http://piumarta.com/software/cola/objmodel2.pdf) [Leo]
+* Jan 16: [Graham & Knuth: Josephus Problem](Paper:-Josephus-Problem) [Scott]
+* Jan 09: [Bagwell: Ideal Hash Trees](Paper:-Ideal-Hash-Trees) :: [pdf](http://lampwww.epfl.ch/papers/idealhashtrees.pdf) [Dann]
 
 
 
