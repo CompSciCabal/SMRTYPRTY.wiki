@@ -8,10 +8,10 @@
 
 **January potpourri**
 
-* Jan 30: [Strachey: Fundamental Concepts in Programming Languages](Paper:-Fundamental-Concepts-in-Programming-Languages) :: [pdf](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf) [Ben]
-* Jan 23: [Piumarta & Warth: Open, extensible object models](Paper:-Open-extensible-object-models) :: [pdf](http://piumarta.com/software/cola/objmodel2.pdf) [Leo]
-* Jan 16: [Graham & Knuth: Josephus Problem](Paper:-Josephus-Problem) [Scott]
-* Jan 09: [Bagwell: Ideal Hash Trees](Paper:-Ideal-Hash-Trees) :: [pdf](http://lampwww.epfl.ch/papers/idealhashtrees.pdf) [Dann]
+* Jan 30: [Strachey: Fundamental Concepts in Programming Languages](Paper;-Fundamental-Concepts-in-Programming-Languages) :: [pdf](http://www.itu.dk/courses/BPRD/E2009/fundamental-1967.pdf) [Ben]
+* Jan 23: [Piumarta & Warth: Open, extensible object models](Paper=-Open-extensible-object-models) :: [pdf](http://piumarta.com/software/cola/objmodel2.pdf) [Leo]
+* Jan 16: [Graham & Knuth: Josephus Problem](Paper#-Josephus-Problem) [Scott]
+* Jan 09: [Bagwell: Ideal Hash Trees](Paper!-Ideal-Hash-Trees) :: [pdf](http://lampwww.epfl.ch/papers/idealhashtrees.pdf) [Dann]
 
 
 
