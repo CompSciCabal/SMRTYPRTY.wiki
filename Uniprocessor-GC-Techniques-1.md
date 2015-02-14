@@ -1,5 +1,7 @@
 # Uniprocessor GC Techniques, 1
 
+[Presenters' notes here](https://github.com/CompSciCabal/SMRTYPRTY/blob/master/papers/uniprocessor-garbage-collection-techniques.md)
+
 Some interesting related topics to tonight's discussion
 
 * [Sorted Array Faster than Unsorted Array?](http://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-an-unsorted-array)
