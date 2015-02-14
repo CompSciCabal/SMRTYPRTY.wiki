@@ -1,5 +1,35 @@
 Add your name to the list below with your ideas for papers and books. If someone else has already added it, please add it again -- we may use a frequency count as part of our decision strategy.
 
+## Source material, chunked into month-long segments
+
+### Memory management, round two
+
+- Pizlo, Petrank, and Steensgaard, [A Study of Concurrent Real-Time Garbage Collectors](www.cs.technion.ac.il/~erez/Papers/real-time-pldi.pdf) - a fast GC for Chicken Scheme
+- Baker and Hewitt, [The Incremental Garbage Collection of Processes](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-454.pdf) - the paper on futures 
+- Dan Grossman, [The Transactional Memory / Garbage Collection Analogy](http://homes.cs.washington.edu/~djg/papers/analogy_oopsla07.pdf)
+- Marlow, Harris, James, SPJ [Parallel Generational-Copying GC](http://community.haskell.org/~simonmar/papers/parallel-gc.pdf)
+- Marlow, SPJ [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
+
+### ML and types
+
+- Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml use, semantics, and implementation)
+- Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
+- Wadler, [Propositions as Types](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)
+- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
+
+### Metaprogramming
+
+Some stuff for {typed, staged} metaprogramming:
+
+- Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
+- Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
+- Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
+
+
+
+
+## Source material, by contributor
+
 ### Leo
 
 **Interesting papers for the between-books period**
