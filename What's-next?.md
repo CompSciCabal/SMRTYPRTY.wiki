@@ -1,6 +1,4 @@
-Add your name to the list below with your ideas for papers and books. If someone else has already added it, please add it again -- we may use a frequency count as part of our decision strategy.
-
-## Source material, chunked into month-long segments
+## Source material, by topic/month
 
 ### Memory management, round two
 
@@ -24,11 +22,12 @@ Some stuff for {typed, staged} metaprogramming:
 - Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
-
-
+- Asai, Matsuoka, Yonezawa, [Duplication and Partial Evaluation -- For a Better Understanding of Reflective Languages](https://cs.au.dk/~hosc/local/LaSC-9-23-pp203-241.pdf)
 
 
 ## Source material, by contributor
+
+Add your name to the list below with your ideas for papers and books. If someone else has already added it, please add it again -- we may use a frequency count as part of our decision strategy.
 
 ### Leo
 
