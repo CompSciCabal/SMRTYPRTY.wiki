@@ -21,8 +21,8 @@ Some stuff for {typed, staged} metaprogramming:
 - Pizlo, Petrank, and Steensgaard, [A Study of Concurrent Real-Time Garbage Collectors](www.cs.technion.ac.il/~erez/Papers/real-time-pldi.pdf) - a fast GC for Chicken Scheme
 - Baker and Hewitt, [The Incremental Garbage Collection of Processes](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-454.pdf) - the paper on futures 
 - Dan Grossman, [The Transactional Memory / Garbage Collection Analogy](http://homes.cs.washington.edu/~djg/papers/analogy_oopsla07.pdf)
-- Marlow, Harris, James, SPJ [Parallel Generational-Copying GC](http://community.haskell.org/~simonmar/papers/parallel-gc.pdf)
-- Marlow, SPJ [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
+- Marlow, Harris, James, SPJ, [Parallel Generational-Copying GC](http://community.haskell.org/~simonmar/papers/parallel-gc.pdf)
+- Marlow, SPJ, [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
 
 
 
