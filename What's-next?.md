@@ -1,13 +1,5 @@
 ## Source material, by topic/month
 
-### Memory management, round two
-
-- Pizlo, Petrank, and Steensgaard, [A Study of Concurrent Real-Time Garbage Collectors](www.cs.technion.ac.il/~erez/Papers/real-time-pldi.pdf) - a fast GC for Chicken Scheme
-- Baker and Hewitt, [The Incremental Garbage Collection of Processes](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-454.pdf) - the paper on futures 
-- Dan Grossman, [The Transactional Memory / Garbage Collection Analogy](http://homes.cs.washington.edu/~djg/papers/analogy_oopsla07.pdf)
-- Marlow, Harris, James, SPJ [Parallel Generational-Copying GC](http://community.haskell.org/~simonmar/papers/parallel-gc.pdf)
-- Marlow, SPJ [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
-
 ### ML and types
 
 - Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml use, semantics, and implementation)
@@ -23,6 +15,15 @@ Some stuff for {typed, staged} metaprogramming:
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
 - Asai, Matsuoka, Yonezawa, [Duplication and Partial Evaluation -- For a Better Understanding of Reflective Languages](https://cs.au.dk/~hosc/local/LaSC-9-23-pp203-241.pdf)
+
+### Memory management, round two
+
+- Pizlo, Petrank, and Steensgaard, [A Study of Concurrent Real-Time Garbage Collectors](www.cs.technion.ac.il/~erez/Papers/real-time-pldi.pdf) - a fast GC for Chicken Scheme
+- Baker and Hewitt, [The Incremental Garbage Collection of Processes](ftp://publications.ai.mit.edu/ai-publications/pdf/AIM-454.pdf) - the paper on futures 
+- Dan Grossman, [The Transactional Memory / Garbage Collection Analogy](http://homes.cs.washington.edu/~djg/papers/analogy_oopsla07.pdf)
+- Marlow, Harris, James, SPJ [Parallel Generational-Copying GC](http://community.haskell.org/~simonmar/papers/parallel-gc.pdf)
+- Marlow, SPJ [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
+
 
 
 ## Source material, by contributor
