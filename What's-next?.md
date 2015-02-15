@@ -2,10 +2,10 @@
 
 ### ML and types
 
-- Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml use, semantics, and implementation)
+- Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml and its semantics and implementation)
+- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
 - Wadler, [Propositions as Types](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)
-- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 
 ### Metaprogramming
 
