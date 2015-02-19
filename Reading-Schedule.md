@@ -1,8 +1,8 @@
-This is the reading schedule for the CS Cabal Friday night meeting, hosted at Bento Miso unless otherwise specified.
+This is the reading schedule for the CS Cabal Friday night meeting. Events listed below are hosted at Bento Miso unless otherwise specified.
 
-The Thursday night [SICP Mark II group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II) has its own schedule.
+The Thursday night [SICP Mark II group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II) has its own scheduling page.
 
-The old [SICP Mark I schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I) has been enshrined on its own page.
+The old [SICP Mark I schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I) has been enshrined separately.
 
 --------------------------
 
