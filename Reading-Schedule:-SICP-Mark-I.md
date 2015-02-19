@@ -1,5 +1,3 @@
-**---------------- HISTORICAL ---------------------**
-
 Below is our entire SICP reading schedule, with links to the extant weekly recaps. We met every Friday from the fall of 2013 to the winter of 2014, with a few holiday breaks and a couple of months off in the summer. It was an intense and amazing journey, and one that changed everyone involved forever.
 
 Format is
