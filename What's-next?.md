@@ -11,7 +11,7 @@
 - Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
-
+- 
 - Kiselyov 2014, [The Design and Implementation of BER MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html#ber-design)
 - Rompf and Odersky 2010, [Lightweight Modular Staging](http://delivery.acm.org/10.1145/2190000/2184345/p121-rompf.pdf)
 - Carette, Kiselyov and Shan 2009, [Finally Tagless, Partially Evaluated Tagless Staged Interpreters for Simpler Typed Languages](http://okmij.org/ftp/tagless-final/JFP.pdf) 
@@ -20,7 +20,7 @@
 
 - Wand and Friedman 1988, [The Mystery of the Tower Revealed: a Non-Reflective Description of the Reflective Tower](https://cs.au.dk/~hosc/local/LaSC-1-1-pp11-37.pdf)
 - Asai, Matsuoka, Yonezawa, [Duplication and Partial Evaluation -- For a Better Understanding of Reflective Languages](https://cs.au.dk/~hosc/local/LaSC-9-23-pp203-241.pdf)
-
+-
 - Kohlbecker, Friedman, Felleisen, Duba 1986, [Hygenic Macro Expansion](http://www.cs.indiana.edu/ftp/techreports/TR194.pdf)
 - Flatt 2002, [Composable and Compilable Macros: You Want it When?](https://www.cs.utah.edu/plt/publications/macromod.pdf)
 - Flatt, Darais, Culpepper, Findler 2012, [Macros that work together](http://www.cs.utah.edu/plt/expmodel-6/)
