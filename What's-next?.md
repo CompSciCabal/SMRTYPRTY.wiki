@@ -5,19 +5,31 @@
 - Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml and its semantics and implementation)
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
-- Wadler, [Propositions as Types](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)
 
-### Metaprogramming
-
-Some stuff for {typed, staged} metaprogramming:
+### Metaprogramming: typed and staged
 
 - Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
 
-Untyped, but maybe still relevant (or maybe its own topic):
+- Kiselyov 2014, [The Design and Implementation of BER MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html#ber-design)
+- Rompf and Odersky 2010, [Lightweight Modular Staging](http://delivery.acm.org/10.1145/2190000/2184345/p121-rompf.pdf)
+- Carette, Kiselyov and Shan 2009, [Finally Tagless, Partially Evaluated Tagless Staged Interpreters for Simpler Typed Languages](http://okmij.org/ftp/tagless-final/JFP.pdf) 
 
+### Metaprogramming: the tower of power
+
+- Wand and Friedman 1988, [The Mystery of the Tower Revealed: a Non-Reflective Description of the Reflective Tower](https://cs.au.dk/~hosc/local/LaSC-1-1-pp11-37.pdf)
 - Asai, Matsuoka, Yonezawa, [Duplication and Partial Evaluation -- For a Better Understanding of Reflective Languages](https://cs.au.dk/~hosc/local/LaSC-9-23-pp203-241.pdf)
+
+- Kohlbecker, Friedman, Felleisen, Duba 1986, [Hygenic Macro Expansion](http://www.cs.indiana.edu/ftp/techreports/TR194.pdf)
+- Flatt 2002, [Composable and Compilable Macros: You Want it When?](https://www.cs.utah.edu/plt/publications/macromod.pdf)
+- Flatt, Darais, Culpepper, Findler 2012, [Macros that work together](http://www.cs.utah.edu/plt/expmodel-6/)
+
+
+### Types are propositions, programs are proofs
+
+- Wadler, [Propositions as Types](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)
+
 
 ### Memory management, round two
 
