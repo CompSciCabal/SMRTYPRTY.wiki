@@ -154,11 +154,11 @@ I am thinking of extracting a chapter or segment out of the following ones
 
 
 ### yomna
-I don't know if I'm allowed to contribute, but I'm going to anyway.
 - An Introduction to Mathematical Cryptography by Silverstein ... this book explains everything from information theory to group theory to elliptic curves really, really well.
 - Visual Group Theory by Nathan Carter ... learn group theory the most intuitive way, using pictures!
 - GEB, so we can understand all the GEB jokes ~everywhere~
 - a book on practical cryptography?
+- [M. Nielsen's open source book on neural networks and deep learning](http://neuralnetworksanddeeplearning.com) (I've started reading this and it's quite well-written.)
 
 ### Andrey
 
