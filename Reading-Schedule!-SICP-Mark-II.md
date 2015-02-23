@@ -1,6 +1,6 @@
 - [Mailing List](https://groups.google.com/forum/#!forum/cs-cabal): Use the **[SICPv2]** tag in your email subjects
 - [Calendar (so you don't forget!)](https://www.google.com/calendar/ical/tcgi3migt1uhrohobcas9ssa3s%40group.calendar.google.com/public/basic.ics)
-- [Location: Toronto Reference Library](http://www.torontopubliclibrary.ca/detail.jsp?Entt=RDMLIB018&R=LIB018)
+- [Location: Toronto Reference Library](http://www.torontopubliclibrary.ca/detail.jsp?Entt=RDMLIB018&R=LIB018) - we will meet in Balzac's coffee. Just outside the library entrance. 
 
 # Exercises
 
