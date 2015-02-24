@@ -1,3 +1,6 @@
+Todo: explore more 'pearl' style papers.
+
+
 ## Source material, by topic/month
 
 ### ML and types
@@ -40,7 +43,13 @@
 - Marlow, SPJ, [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
 
 
-### Logic programming (culminating in miniKanren implementations)
+### Logic programming
+
+- selections from http://minikanren.org/#papers
+- Wheeler, [Representing Game Dialogue as Expressions in First-Order Logic](http://ir.lib.uwo.ca/cgi/viewcontent.cgi?article=2646&context=etd)
+- Hemann and Friedman, [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
+- our own miniKanren implementations
+
 
 
 ### Session types
