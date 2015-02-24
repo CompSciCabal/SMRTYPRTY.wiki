@@ -40,6 +40,14 @@
 - Marlow, SPJ, [Multicore Garbage Collection with Local Heaps](http://research.microsoft.com/en-us/um/people/simonpj/papers/parallel/local-gc.pdf)
 
 
+### Logic programming (culminating in miniKanren implementations)
+
+
+### Session types
+
+
+
+
 
 ## Source material, by contributor
 
