@@ -1,14 +1,14 @@
-**Welcome to the CS Cabal wiki!**
+#### Welcome to the CS Cabal wiki!
 
-### Schedules
+##### Schedules
 
 The [classic Friday night meetings](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule). We're currently reading CS papers for a few months before picking our next book.
 
 We're also [reading SICP again](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II), because it was so much fun the first time!
 
-### Also
+##### Also
 
-We finished SICP at the end of 2014. We're reading short works and papers for awhile before tackling our next book -- SICP is a hard act to follow.
+We finished the first read-through of SICP at the end of 2014. We're reading short works and papers for awhile before tackling our next book -- SICP is a hard act to follow.
 
 We use this wiki for meeting notes, problem solving and idea gestation. Use the Pages link above to get to the good stuff. 
 
