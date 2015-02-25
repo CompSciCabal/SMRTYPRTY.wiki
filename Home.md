@@ -1,7 +1,4 @@
-CS Cabal
-=========
-
-Welcome to the CS Cabal wiki!
+**Welcome to the CS Cabal wiki!**
 
 ### Schedules
 
