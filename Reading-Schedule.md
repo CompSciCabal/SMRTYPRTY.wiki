@@ -1,4 +1,4 @@
-This is the reading schedule for the CS Cabal Friday night meeting. Events listed below are hosted at Bento Miso unless otherwise specified.
+This is the reading schedule for the CS Cabal Friday night meeting. Events listed below are hosted at Bento Miso at 6:30pm unless otherwise specified.
 
 The [SICPv2 reading group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II) has its own scheduling page.
 
