@@ -3,7 +3,7 @@ Todo: explore more 'pearl' style papers.
 
 ## Source material, by topic/month
 
-### ML and types
+### Types, polymorphism, and inference
 
 - Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
