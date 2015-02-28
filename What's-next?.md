@@ -70,6 +70,7 @@ Add your name to the list below with your ideas for papers and books. If someone
 - [Lamport on clocks and distributed systems](https://encrypted.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0CCkQFjAB&url=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Flamport%2Fpubs%2Ftime-clocks.pdf&ei=fdg6VJzvMIahyQTR-YCIDA&usg=AFQjCNGRqJtsBsTe-mI-5G00HkSyr81zaA&sig2=TuYrw-7ryDjte-1z_asNXA&bvm=bv.77161500,d.aWw)
 - [Canny on edge detection](http://www.csee.wvu.edu/~xinl/library/papers/comp/canny1986.pdf)
 - [Implementing deletion for Okasaki's Red/Black Trees](http://matt.might.net/articles/red-black-delete/) (not strictly speaking "a paper", but still interesting)
+- [Probabilistic memory safety for unsafe languages](http://people.cs.umass.edu/~emery/pubs/fp014-berger.pdf) (I know nothing about this, other than it was the first link on a search result for "probabilistic garbage collector")
 
 **Books of Interest**
 - [Interconnections](http://www.amazon.com/Interconnections-Bridges-Switches-Internetworking-Protocols/dp/0201634481)
