@@ -9,6 +9,8 @@ Todo: explore more 'pearl' style papers.
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
 
+- Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
+
 ### Metaprogramming: typed and staged
 
 - Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
