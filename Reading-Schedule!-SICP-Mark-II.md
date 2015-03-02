@@ -14,14 +14,14 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
   - Section 1.1 (p4-30)
   - Lecture: [1A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/1a-overview-and-introduction-to-lisp)
   - Exercises: 1.2, 1.3, 1.5, 1.6, 1.7, 1.8
-- 5th March @ 1830hrs in Toronto Reference Library
+- 5th March @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 1.2 (p31-56)
   - Lecture: [1B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/1b-procedures-and-processes-substitution-model)
   - Exercises: 1.9, 1.11, 1.13, 1.16, 1.17, 1.18, 1.20, 1.22, 1.23, 1.24, 1.27, 1.28
   - Warnings:
     - Exercise 1.10 is very difficult to do by hand!
     - Exercises 1.13, and 1.19 are very math heavy. Might be tricky if you are rusty
-- 12th March @ 1830hrs in Toronto Reference Library
+- 12th March @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 1.3 (p56-78)
   - Lecture: [2A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2a-higher-order-procedures)
   - Exercises: TBD
