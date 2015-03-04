@@ -51,7 +51,10 @@ Todo: explore more 'pearl' style papers.
 - Hemann and Friedman, [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 - our own miniKanren implementations
 
+### Quantum Computing
 
+### Parsing
+- [Packrat parsing](file:///home/inaimathi/books/Tech%20Books/packrat-parsing.pdf)
 
 ### Session types
 
