@@ -56,7 +56,7 @@ Todo: explore more 'pearl' style papers.
 - [Quantum Lambda Calculus](http://www.mscs.dal.ca/~selinger/papers/qlambdabook.pdf)
 
 ### Parsing
-- [Packrat parsing](file:///home/inaimathi/books/Tech%20Books/packrat-parsing.pdf)
+- [Packrat parsing](http://www.brynosaurus.com/pub/lang/packrat-icfp02.pdf)
 
 ### Session types
 
