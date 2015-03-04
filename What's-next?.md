@@ -53,6 +53,8 @@ Todo: explore more 'pearl' style papers.
 
 ### Quantum Computing
 
+- [Quantum Lambda Calculus](http://www.mscs.dal.ca/~selinger/papers/qlambdabook.pdf)
+
 ### Parsing
 - [Packrat parsing](file:///home/inaimathi/books/Tech%20Books/packrat-parsing.pdf)
 
