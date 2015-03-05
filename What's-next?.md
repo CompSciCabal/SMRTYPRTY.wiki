@@ -77,6 +77,7 @@ Add your name to the list below with your ideas for papers and books. If someone
 - [Canny on edge detection](http://www.csee.wvu.edu/~xinl/library/papers/comp/canny1986.pdf)
 - [Implementing deletion for Okasaki's Red/Black Trees](http://matt.might.net/articles/red-black-delete/) (not strictly speaking "a paper", but still interesting)
 - [Probabilistic memory safety for unsafe languages](http://people.cs.umass.edu/~emery/pubs/fp014-berger.pdf) (I know nothing about this, other than it was the first link on a search result for "probabilistic garbage collector")
+- [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
 
 **Books of Interest**
 - [Interconnections](http://www.amazon.com/Interconnections-Bridges-Switches-Internetworking-Protocols/dp/0201634481)
