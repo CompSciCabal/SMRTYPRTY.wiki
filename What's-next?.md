@@ -79,7 +79,7 @@ Add your name to the list below with your ideas for papers and books. If someone
 - [Probabilistic memory safety for unsafe languages](http://people.cs.umass.edu/~emery/pubs/fp014-berger.pdf) (I know nothing about this, other than it was the first link on a search result for "probabilistic garbage collector")
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
 
-*Beginnings of Compiler Optimization Month*
+*Beginnings of Compiler Optimization Month*:
 
 - [Trace-based Just In Time Type Specialization for Dynamic Languages (aka Trace Trees)](http://cdn.mozilla.net/pdfjs/tracemonkey.pdf)
 - [Pointer and Escape Analysis for Multithreaded Programs](http://people.csail.mit.edu/rinard/paper/ppopp01.pdf)
