@@ -50,6 +50,7 @@ Todo: explore more 'pearl' style papers.
 - Wheeler, [Representing Game Dialogue as Expressions in First-Order Logic](http://ir.lib.uwo.ca/cgi/viewcontent.cgi?article=2646&context=etd)
 - Hemann and Friedman, [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 - our own miniKanren implementations
+- [embedding Prolog in Haskell](http://spivey.oriel.ox.ac.uk/~mike/silvija/seres_haskell99.pdf)
 
 ### Quantum Computing
 
