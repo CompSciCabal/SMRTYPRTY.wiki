@@ -24,4 +24,4 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 12th March @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 1.3 (p56-78)
   - Lecture: [2A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2a-higher-order-procedures)
-  - Exercises: TBD
+  - Exercises: 1.30, 1.31, 1.32, 1.33, 1.36, 1.37
