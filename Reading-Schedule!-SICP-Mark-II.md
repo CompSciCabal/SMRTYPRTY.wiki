@@ -25,3 +25,23 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
   - Section 1.3 (p56-78)
   - Lecture: [2A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2a-higher-order-procedures)
   - Exercises: 1.30, 1.31, 1.32, 1.33, 1.36, 1.37
+- 19th March @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2 & 2.1 (p79-97)
+  - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
+)
+  - Exercises: TBD
+- 26th March @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.2.1 - 2.2.3 (p97 - 113)
+  - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
+)
+  - Exercises: TBD
+- 2nd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.2.3 (p113 - 126)
+  - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
+)
+  - Exercises: TBD
+- 9th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.2.4 (p126 - 142)
+  - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
+)
+  - Exercises: TBD
