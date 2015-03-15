@@ -264,5 +264,6 @@ For books, I'll restrict myself to exactly five choices:
 
 ### Tim
 
--Write Yourself a Scheme in 48 Hours [http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours] (implementing a scheme in Haskell!)
+-Write Yourself a Scheme in 48 Hours [http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours]
+  
 -The New Turing Omnibus: Sixty-Six Excursions in Computer Science,A. Dewdney
