@@ -260,3 +260,9 @@ For books, I'll restrict myself to exactly five choices:
 - Goldreich, Computational Complexity: A Conceptual Perspective
 - Miller and Nadathur, Programming with Higher-Order Logic
 - Appel, Modern Compiler Implementation in ML
+
+
+### Tim
+
+-Write Yourself a Scheme in 48 Hours [http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours] (implementing a scheme in Haskell!)
+-The New Turing Omnibus: Sixty-Six Excursions in Computer Science,A. Dewdney
