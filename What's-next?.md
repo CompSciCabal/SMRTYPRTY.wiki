@@ -127,6 +127,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - http://piumarta.com/software/cola/objmodel2.pdf
 - http://pdf.aminer.org/000/929/764/garbage_collection_can_be_faster_than_stack_allocation.pdf
 - http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
+- http://conal.net/papers/push-pull-frp/push-pull-frp.pdf
 
 **books**
 - [Compiling with Continuations](http://www.amazon.com/gp/product/052103311X)
