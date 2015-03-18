@@ -267,5 +267,6 @@ For books, I'll restrict myself to exactly five choices:
 ### Tim
 
 - Write Yourself a Scheme in 48 Hours [http://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours]
-  
+- The Art Of Computer Programming, Knuth
+- Programming Pearls  
 - The New Turing Omnibus: Sixty-Six Excursions in Computer Science,A. Dewdney
