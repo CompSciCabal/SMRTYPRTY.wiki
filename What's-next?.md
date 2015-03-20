@@ -6,7 +6,7 @@ Todo: explore more 'pearl' style papers.
 ### Types, polymorphism, and inference
 
 - Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
-      - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section
+      - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
       - [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
