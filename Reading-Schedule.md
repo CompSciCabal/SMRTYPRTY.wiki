@@ -6,10 +6,22 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 
 --------------------------
 
+**April is the inferist month**
+* Apr 24: Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
+* Apr 17: Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
+* Apr 10: [Cardelli: Basic Polymorphic Typechecking](Paper!-Basic-Polymorphic-Typechecking) :: [pdf](http://lucacardelli.name/Papers/BasicTypechecking.pdf) PLUS Type Inference Show & Tell!!
+* Apr 03: Good Friday to thee! No meeting today.
+
+
 **March is in like a polymorphic lion**
-* Mar 27: [Cardelli: Basic Polymorphic Typechecking](Paper!-Basic-Polymorphic-Typechecking) :: [pdf](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
-* Mar 20: Parts 5-9 of [Cardelli & Wegner: On Understanding Types, Data Abstraction, and Polymorphism](Paper!-Understanding-Types---Cardelli-and-Wegner) :: [pdf](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
-* Mar 13: Parts 2-4 of [Cardelli & Wegner: On Understanding Types, Data Abstraction, and Polymorphism](Paper!-Understanding-Types---Cardelli-and-Wegner) :: [pdf](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
+* Mar 27: Parts 5.3-9 of [Cardelli & Wegner: On Understanding Types, Data Abstraction, and Polymorphism](Paper!-Understanding-Types---Cardelli-and-Wegner) :: [pdf](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
+      - Section 5 **Scott**
+      - Section 6 **Dann**
+      - Section 7 **Liav**
+      - Section 8 **Scott**
+      - Section 9 **Dann**
+* Mar 20: Parts 4-5.2 of [Cardelli & Wegner: On Understanding Types, Data Abstraction, and Polymorphism](Paper!-Understanding-Types---Cardelli-and-Wegner) :: [pdf](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
+* Mar 13: Parts 2-3 of [Cardelli & Wegner: On Understanding Types, Data Abstraction, and Polymorphism](Paper!-Understanding-Types---Cardelli-and-Wegner) :: [pdf](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
 * Mar 6: Part 1 of [Cardelli & Wegner: On Understanding Types, Data Abstraction, and Polymorphism](Paper!-Understanding-Types---Cardelli-and-Wegner) :: [pdf](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
 
 
