@@ -11,7 +11,7 @@ Todo: explore more 'pearl' style papers.
       - Next Week:
            - Section 5 **Scott**
            - Section 6 **Dann**
-           - Section 7 **Liev**
+           - Section 7 **Liav**
            - Section 8 **Scott**
            - Section 9 **Dann**
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
