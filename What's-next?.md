@@ -9,11 +9,11 @@ Todo: explore more 'pearl' style papers.
       - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
       - [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
       - Next Week:
-            - Section 5 **Scott**
-            - Section 6 **Dann**
-            - Section 7 **Liev**
-            - Section 8 **Scott**
-            - Section 9 **Dann**
+             - Section 5 **Scott**
+             - Section 6 **Dann**
+             - Section 7 **Liev**
+             - Section 8 **Scott**
+             - Section 9 **Dann**
 
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
