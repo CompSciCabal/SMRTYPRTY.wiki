@@ -7,7 +7,7 @@ Todo: explore more 'pearl' style papers.
 
 - Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
       - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
-      - [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
+      - Wadler, [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
 
@@ -105,6 +105,7 @@ The following are in no particular order.
 - http://www.thoughtworks.com/insights/blog/100-years-computer-science
 - http://blog.acolyer.org/2015/02/16/desert-island-papers-peter-alvaro/
 - http://www.cs.indiana.edu/~dfried/
+- https://www.recurse.com/blog/75-goodbye-paper-of-the-week
 
 **how to read lots of papers**
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
