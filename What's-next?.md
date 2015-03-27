@@ -274,3 +274,5 @@ For books, I'll restrict myself to exactly five choices:
 - The Art Of Computer Programming, Knuth
 - Programming Pearls  
 - The New Turing Omnibus: Sixty-Six Excursions in Computer Science,A. Dewdney
+- Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp, Norvig
+- The Dragon Book
