@@ -266,7 +266,10 @@ For books, I'll restrict myself to exactly five choices:
 - Goldreich, Computational Complexity: A Conceptual Perspective
 - Nielson and Nielson, Principles of Program Analysis
 - Appel, Modern Compiler Implementation in ML
+
 (Books already read from earlier versions of this list: 1)
+
+I also support other books by Appel, as well as CTM (provided it can be finished in finite time...).
 
 ### Tim
 
