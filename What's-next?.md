@@ -264,9 +264,9 @@ For books, I'll restrict myself to exactly five choices:
 - Harper, [Practical foundations for programming languages, 2nd ed.](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
 - Nordström, Petersson, and Smith, [Programming in Martin-Löf's Type Theory](http://www.cse.chalmers.se/research/group/logic/book/book.pdf)
 - Goldreich, Computational Complexity: A Conceptual Perspective
-- Miller and Nadathur, Programming with Higher-Order Logic
+- Nielson and Nielson, Principles of Program Analysis
 - Appel, Modern Compiler Implementation in ML
-
+(Books already read from earlier versions of this list: 1)
 
 ### Tim
 
