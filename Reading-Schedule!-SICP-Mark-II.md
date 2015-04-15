@@ -10,15 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 2nd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 2.2.3 (p113 - 126)
-  - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
-)
-  - Exercises: TBD
-- 9th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 2.2.4 (p126 - 142)
-  - Lecture [3A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3a-henderson-escher-example)
-  - Exercises: TBD
 - 16th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.3 - 2.3.3 (p142 - 161)
   - Lecture [3B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3b-symbolic-differentiation-quotation)
@@ -35,6 +26,9 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
   - Section 2.5.3 (p202 - 217)
   - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
   - Exercises: TBD
+- 14th May -- No Class!
+  - We'll have an extra week to catch up
+  - Caught up? Enjoy the fine Spring weather!
 
 ## Past Meetings
 
@@ -63,4 +57,14 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
   - Section 2.2.1 - 2.2.3 (p97 - 113)
   - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
 )
+  - Exercises: TBD
+
+- 2nd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.2.3 (p113 - 126)
+  - Lecture [2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data
+)
+  - Exercises: TBD
+- 9th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.2.4 (p126 - 142)
+  - Lecture [3A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3a-henderson-escher-example)
   - Exercises: TBD
