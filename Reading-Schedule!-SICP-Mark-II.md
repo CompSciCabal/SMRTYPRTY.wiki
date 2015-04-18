@@ -10,10 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 16th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 2.3 - 2.3.3 (p142 - 161)
-  - Lecture [3B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3b-symbolic-differentiation-quotation)
-  - Exercises: TBD
 - 23rd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.2.4 - 2.4.2 (p161 - 179)
   - Lecture [4A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4a-pattern-matching-and-rule-based-substitution)
@@ -31,7 +27,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
   - Caught up? Enjoy the fine Spring weather!
 
 ## Past Meetings
-
 
 - 26th February @ 1830hrs in Toronto Reference Library
   - Section 1.1 (p4-30)
@@ -67,4 +62,8 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 9th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.2.4 (p126 - 142)
   - Lecture [3A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3a-henderson-escher-example)
+  - Exercises: TBD
+- 16th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.3 - 2.3.3 (p142 - 161)
+  - Lecture [3B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3b-symbolic-differentiation-quotation)
   - Exercises: TBD
