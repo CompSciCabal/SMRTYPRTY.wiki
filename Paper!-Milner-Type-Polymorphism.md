@@ -1,8 +1,8 @@
 # Paper Overview
 
 The thrust of the paper is in its two theorems
-* The semantic soundness theorem (section 3) says that IF a program is "well-typed", then evaluating that expression will not result in a type error at runtime.
-* The syntactic soundness theorem (section 4) says that IF a certain algorithm (imaginatively named Algorithm W) can assign a type to an expression, then that expression is well-typed.
+* The **semantic soundness theorem** (section 3) says that IF a program is "well-typed", THEN evaluating that expression will not result in a type error at runtime.
+* The **syntactic soundness theorem** (section 4) says that IF a certain algorithm (imaginatively named Algorithm W) can assign a type to an expression, THEN that expression is well-typed.
 
 Putting them together, we see that any expression that Algorithm W can give a type to can be evaluated without runtime type errors.
 
