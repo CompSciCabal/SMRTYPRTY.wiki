@@ -19,3 +19,9 @@ The bulk of the paper is then concerned with the details of what type errors we 
   * The Syntactic Soundness theorem
   * Algorithm J
 5. Types in Extended Languages
+
+# Section 3: The Semantic Soundness Theorem
+
+Two possibly useful resources:
+* [Section 3 Cheat Sheet](https://github.com/pbevin/milner-type-poly/blob/master/cheatsheet/cheatsheet.pdf)
+* [Semantic Soundness Theorem dissection](https://github.com/pbevin/milner-type-poly/blob/master/Semantic%20Soundness%20Theorem.pdf). While studying the proof on page 364, I found myself continually having to refer to the definition of well-typed on page 362 and the semantic equation on page 358. So I saved myself approximately $372 in headache pills by making a PDF with six pages, one for each of the cases in the grammar.
