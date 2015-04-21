@@ -7,8 +7,8 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 --------------------------
 
 **April is the inferist month**
-* Apr 24: Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
-* Apr 17: Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
+* Apr 24: Part 3 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
+* Apr 17: Parts 1 and 2 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 * Apr 10: [Cardelli: Basic Polymorphic Typechecking](Paper!-Basic-Polymorphic-Typechecking) :: [pdf](http://lucacardelli.name/Papers/BasicTypechecking.pdf) PLUS Type Inference Show & Tell!!
 * Apr 03: Good Friday to thee! No meeting today.
 
