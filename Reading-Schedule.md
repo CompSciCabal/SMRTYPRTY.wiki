@@ -6,6 +6,14 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 
 --------------------------
 
+**May we all become type theorists**
+* May 29: 
+* May 22: 
+* May 15: 
+* May 08: 
+* May 01: Part 3.5-3.7 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
+
+
 **April is the inferist month**
 * Apr 24: Part 3 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 * Apr 17: Parts 1 and 2 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
