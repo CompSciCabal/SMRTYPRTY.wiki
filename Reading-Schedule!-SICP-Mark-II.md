@@ -10,10 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 23rd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 2.2.4 - 2.4.2 (p161 - 179)
-  - Lecture [4A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4a-pattern-matching-and-rule-based-substitution)
-  - Exercises: TBD
 - 30th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.4.3 - 2.5.2 (p179 - 202)
   - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
@@ -66,4 +62,8 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 16th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.3 - 2.3.3 (p142 - 161)
   - Lecture [3B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3b-symbolic-differentiation-quotation)
+  - Exercises: TBD
+- 23rd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.2.4 - 2.4.2 (p161 - 179)
+  - Lecture [4A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4a-pattern-matching-and-rule-based-substitution)
   - Exercises: TBD
