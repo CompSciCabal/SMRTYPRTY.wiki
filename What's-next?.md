@@ -151,6 +151,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - Pearls of Functional Programming
 - Udi Manber's Introduction to Algorithms
 - http://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface/
+- http://loup-vaillant.fr/tutorials/earley-parsing/
 
 **build-a-lisp books**
 - C: http://www.buildyourownlisp.com
