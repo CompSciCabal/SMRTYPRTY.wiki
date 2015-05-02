@@ -10,7 +10,7 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 * May 29: 
 * May 22: 
 * May 15: 
-* May 08: 
+* May 08: MEETING AT SUD FORNO! Part 3.7 + 4.1 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 * May 01: Part 3.5-3.7 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 
 
