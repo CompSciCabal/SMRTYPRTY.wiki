@@ -19,7 +19,7 @@ Todo: explore more 'pearl' style papers.
 - maybe:
 - Kiselyov 2014, [The Design and Implementation of BER MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html#ber-design)
 - Rompf and Odersky 2010, [Lightweight Modular Staging](http://delivery.acm.org/10.1145/2190000/2184345/p121-rompf.pdf)
-- Rompf et al, [Go Meta!](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
+- Rompf et al 2015, [Go Meta!](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
 - Carette, Kiselyov and Shan 2009, [Finally Tagless, Partially Evaluated Tagless Staged Interpreters for Simpler Typed Languages](http://okmij.org/ftp/tagless-final/JFP.pdf) 
 - Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml and its semantics and implementation)
 
