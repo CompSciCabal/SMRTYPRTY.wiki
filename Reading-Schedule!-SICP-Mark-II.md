@@ -10,10 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 30th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 2.4.3 - 2.5.2 (p179 - 202)
-  - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
-  - Exercises: TBD
 - 7th May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.5.3 (p202 - 217)
   - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
@@ -21,6 +17,46 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 14th May -- No Class!
   - We'll have an extra week to catch up
   - Caught up? Enjoy the fine Spring weather!
+- 21st May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3 - 3.1.2 (p217 - 229)
+  - Lecture [5A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5a-assignment-state-and-side-effects)
+  - Exercises: TBD
+- 28th May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.1.3 - 3.2.2 (p229 - 244)
+  - Lecture [5A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5a-assignment-state-and-side-effects)
+  - Exercises: TBD
+- 4th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.2.3 - 3.3.1 (p244 - 261)
+  - Lecture [5B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5b-computational-objects)
+  - Exercises: TBD
+- 11th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.3.2 - 3.3.3 (p261 - 273)
+  - Lecture [5B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5b-computational-objects)
+  - Exercises: TBD
+- 18th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.3.4 (p274 - 285)
+  - Lecture: N/A
+  - Exercises: TBD
+- 25th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.3.5 - 3.4.1 (p285 - 303)
+  - Lecture N/A
+  - Exercises: TBD
+- 2nd July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.4.2 (p303 - 316)
+  - Lecture [6A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6a-streams-part-1)
+  - Exercises: TBD
+- 9th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.5 - 3.5.1 (p316 - 326)
+  - Lecture [6A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6a-streams-part-1)
+  - Exercises: TBD
+- 16th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.5.2 (p326 - 346)
+  - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
+  - Exercises: TBD
+- 23rd July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.5.4 - 3.5.5 (p346 - 359)
+  - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
+  - Exercises: TBD
 
 ## Past Meetings
 
@@ -66,4 +102,8 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 23rd April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.2.4 - 2.4.2 (p161 - 179)
   - Lecture [4A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4a-pattern-matching-and-rule-based-substitution)
+  - Exercises: TBD
+- 30th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.4.3 - 2.5.2 (p179 - 202)
+  - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
   - Exercises: TBD
