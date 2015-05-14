@@ -195,7 +195,8 @@ I am thinking of extracting a chapter or segment out of the following ones
  - crypto course: http://www.cs.rit.edu/~ib/Classes/CS482-705_Winter10-11/index.html
  - cybernauts awake!  Seems to have interesting discussion of the ethical considerations of technology, a bit dated, but sometimes you just gotta have frames, http://www.starcourse.org/cybernauts/
  - Feynman lectures on physics (? Maybe too off topic, but they've been on my shelf for 5 years now :) )
-
+ - Bayesian Methods in Python, (free and author lives in Toronto) http://camdavidsonpilon.github.io/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/
+ - Copying The neural net one from Yomna, http://neuralnetworksanddeeplearning.com
 
 ### yomna
 - An Introduction to Mathematical Cryptography by Silverstein ... this book explains everything from information theory to group theory to elliptic curves really, really well.
