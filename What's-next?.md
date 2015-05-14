@@ -107,6 +107,7 @@ The following are in no particular order.
 - http://blog.acolyer.org/2015/02/16/desert-island-papers-peter-alvaro/
 - http://www.cs.indiana.edu/~dfried/
 - https://www.recurse.com/blog/75-goodbye-paper-of-the-week
+- https://gist.github.com/mrb/e015c37e2b851be2b6ae
 
 **how to read lots of papers**
 https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
