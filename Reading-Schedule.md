@@ -7,9 +7,9 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 --------------------------
 
 **May we all become type theorists**
-* May 29: 
-* May 22: 
-* May 15: 
+* May 29: Vacation!
+* May 22: Milner wrap-up party and Algorithm W show-and-tell
+* May 15: Parts 4 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 * May 08: MEETING AT SUD FORNO! Parts 3.7 + 4.1 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 * May 01: Parts 3.5-3.7 of Milner, [A Theory of Type Polymorphism in Programming](Paper!-Milner-Type-Polymorphism) :: [pdf](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf)
 
