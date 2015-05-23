@@ -10,6 +10,7 @@ Todo: explore more 'pearl' style papers.
       - Wadler, [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
 - Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
 - Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
+- [Henk: a typed intermediate language](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=CE6EC8221EB07BBFC45AFABF141C10BD?doi=10.1.1.50.7152&rep=rep1&type=pdf)
 
 ### Metaprogramming: typed and staged
 
