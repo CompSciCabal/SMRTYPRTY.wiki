@@ -1,4 +1,5 @@
 Notes on why type theory is important
+
 Pete discussed his experience with writing the Cardelli type checker.
 * Js implementation first, found several bugs that were type errors while writing it.  Got it working, but he found it unstatisying.
 * Haskell implementation he found really made him understand it.
