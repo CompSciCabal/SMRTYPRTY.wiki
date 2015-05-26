@@ -9,7 +9,7 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 * June 5: Propositions as Types ([pdf](http://homepages.inf.ed.ac.uk/wadler/topics/history.html#propositions-as-types))
 * June 12: Theorems for Free ([pdf](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf))
 * June 19: Theorems for Free (continued)
-* June 26: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://homepages.inf.ed.ac.uk/wadler/papers/class/class.ps))
+* June 26: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://homepages.inf.ed.ac.uk/wadler/papers/class/class.ps))  (Some [notes](http://okmij.org/ftp/Computation/typeclass.html) by Oleg.)
 
 **May we all become type theorists**
 * May 29: Vacation!
