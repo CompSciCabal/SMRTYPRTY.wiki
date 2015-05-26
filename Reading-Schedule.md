@@ -5,6 +5,11 @@ The [SICPv2 reading group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Readin
 The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I) has been enshrined for posterity.
 
 --------------------------
+**June : WadlerPaper p => Week -> p**
+* June 5: Propositions as Types ([pdf](http://homepages.inf.ed.ac.uk/wadler/topics/history.html#propositions-as-types))
+* June 12: Theorems for Free ([pdf](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf))
+* June 19: Theorems for Free (continued)
+* June 26: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://homepages.inf.ed.ac.uk/wadler/papers/class/class.ps))
 
 **May we all become type theorists**
 * May 29: Vacation!
