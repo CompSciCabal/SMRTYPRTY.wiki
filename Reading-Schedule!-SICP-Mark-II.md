@@ -10,17 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 7th May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 2.5.3 (p202 - 217)
-  - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
-  - Exercises: TBD
-- 14th May -- No Class!
-  - We'll have an extra week to catch up
-  - Caught up? Enjoy the fine Spring weather!
-- 21st May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 3 - 3.1.2 (p217 - 229)
-  - Lecture [5A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5a-assignment-state-and-side-effects)
-  - Exercises: TBD
 - 28th May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.1.3 - 3.2.2 (p229 - 244)
   - Lecture [5A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5a-assignment-state-and-side-effects)
@@ -106,4 +95,15 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 30th April @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 2.4.3 - 2.5.2 (p179 - 202)
   - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
+  - Exercises: TBD
+- 7th May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 2.5.3 (p202 - 217)
+  - Lecture [4B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/4b-generic-operators)
+  - Exercises: TBD
+- 14th May -- No Class!
+  - We'll have an extra week to catch up
+  - Caught up? Enjoy the fine Spring weather!
+- 21st May @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3 - 3.1.2 (p217 - 229)
+  - Lecture [5A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5a-assignment-state-and-side-effects)
   - Exercises: TBD
