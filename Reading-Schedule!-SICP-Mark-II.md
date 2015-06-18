@@ -10,14 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 11th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 3.3.2 - 3.3.3 (p261 - 273)
-  - Lecture [5B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5b-computational-objects)
-  - Exercises: TBD
-- 18th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 3.3.4 (p274 - 285)
-  - Lecture: N/A
-  - Exercises: TBD
 - 25th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.3.5 - 3.4.1 (p285 - 303)
   - Lecture N/A
@@ -106,4 +98,12 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 4th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.2.3 - 3.3.1 (p244 - 261)
   - Lecture [5B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5b-computational-objects)
+  - Exercises: TBD
+- 11th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.3.2 - 3.3.3 (p261 - 273)
+  - Lecture [5B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/5b-computational-objects)
+  - Exercises: TBD
+- 18th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.3.4 (p274 - 285)
+  - Lecture: N/A
   - Exercises: TBD
