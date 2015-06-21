@@ -5,11 +5,14 @@ The [SICPv2 reading group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Readin
 The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I) has been enshrined for posterity.
 
 --------------------------
+**July Miranda ML MetaML MetaMetaML and MegaMetaML
+* July 03: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://homepages.inf.ed.ac.uk/wadler/papers/class/class.ps))  (Some [notes](http://okmij.org/ftp/Computation/typeclass.html) by Oleg.)
+
 **June : MonadReader m => Week -> m WadlerPaper**
-* June 26: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://homepages.inf.ed.ac.uk/wadler/papers/class/class.ps))  (Some [notes](http://okmij.org/ftp/Computation/typeclass.html) by Oleg.)
+* June 26: Theorems for Free, the finale
 * June 19: Theorems for Free (continued)
 * June 12: Theorems for Free ([pdf](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf))
-* June 5: Propositions as Types ([pdf](http://homepages.inf.ed.ac.uk/wadler/topics/history.html#propositions-as-types))
+* June 05: Propositions as Types ([pdf](http://homepages.inf.ed.ac.uk/wadler/topics/history.html#propositions-as-types))
 
 **May we all become type theorists**
 * May 29: Vacation!
