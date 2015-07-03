@@ -6,7 +6,7 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 
 --------------------------
 **July Miranda ML MetaML MetaMetaML and MegaMetaML**
-* July 03: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf))  (Some [notes](http://okmij.org/ftp/Computation/typeclass.html) by Oleg.)
+* July 03: How to make ad-hoc polymorphism less ad-hoc ([pdf](http://people.csail.mit.edu/dnj/teaching/6898/papers/wadler88.pdf))  (Some [notes](http://okmij.org/ftp/Computation/typeclass.html) by Oleg.)
 
 **June : MonadReader m => Week -> m WadlerPaper**
 * June 26: Theorems for Free, the finale
