@@ -1,6 +1,17 @@
 http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf
 
-This is a practical paper, and it will help to follow along in MetaOCaml.  You will need to first install OCaml and its package manager, `opam`.
+This is a practical paper, and it will help to follow along in MetaOCaml.  You will need to first install OCaml and its package manager, `opam`.  You can then run `metaocaml` and the examples in the paper should work as shown.
+
+```
+$ metaocaml
+BER MetaOCaml toplevel, version N 101
+        OCaml version 4.01.0
+
+# let a = 1+2;;
+val a : int = 3
+# let a = .<1+2>.;;
+val a : int code = .<1 + 2>.
+```
 
 ## Installing MetaOCaml on Debian/Ubuntu
 
