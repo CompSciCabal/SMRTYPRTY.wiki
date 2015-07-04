@@ -18,3 +18,7 @@ brew install ocaml
 brew install opam
 opam switch 4.01.0+BER
 ```
+
+## Installing MetaOCaml on gNewSense in a Faraday cage with a 60ft air gap
+
+Haha, you're on your own.
