@@ -2,11 +2,14 @@ This is a practical paper, and it will help to follow along in MetaOCaml.  You w
 
 ## Installing MetaOCaml on Debian/Ubuntu
 
-See instructions [here](https://ocaml.org/docs/install.html#Debian) or just:
+See [OCaml installation instructions here](https://ocaml.org/docs/install.html#Debian) and [MetaOCaml installation instructions here](http://okmij.org/ftp/ML/MetaOCaml.html) or just:
 
 ```sh
 apt-get install ocaml
 opam switch 4.01.0+BER
+opam init  # yes, you do want to update files
+eval `opam config env`
+opam switch 4.01.0+BER  # this will take 78.3 times the age of the universe
 ```
 
 ## Installing MetaOCaml on Mac with Homebrew
