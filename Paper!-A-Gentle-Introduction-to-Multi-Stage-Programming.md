@@ -35,6 +35,7 @@ brew install opam
 opam init  # yes, you do want to update files
 eval `opam config env`
 opam switch 4.01.0+BER  # this will take 78.3 times the age of the universe
+eval `opam config env`  # i had to do this again after opam switch
 ```
 
 ## Installing MetaOCaml on gNewSense in a Faraday cage with a 60ft air gap and only a 5V battery in place of a keyboard
