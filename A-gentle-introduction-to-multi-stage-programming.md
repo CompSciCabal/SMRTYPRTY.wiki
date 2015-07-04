@@ -1,6 +1,6 @@
 http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf
 
-This is a practical paper, and it will help to follow along in MetaOCaml.  You will need to first install OCaml and its package manager, `opam`.  You can then run `metaocaml` and the examples in the paper should work as shown.
+This is a practical paper, and it will help to follow along in MetaOCaml.  You will need to first install OCaml and its package manager, `opam` (see instructions below).  You can then run `metaocaml` and the examples in the paper should work as shown.
 
 ```
 $ metaocaml
