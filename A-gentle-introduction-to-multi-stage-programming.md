@@ -18,7 +18,7 @@ brew install ocaml
 brew install opam
 opam init  # yes, you do want to update files
 eval `opam config env`
-opam switch 4.01.0+BER
+opam switch 4.01.0+BER  # this will take 78.3 times the age of the universe
 ```
 
 ## Installing MetaOCaml on gNewSense in a Faraday cage with a 60ft air gap
