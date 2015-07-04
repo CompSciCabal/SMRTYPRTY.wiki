@@ -11,11 +11,13 @@ opam switch 4.01.0+BER
 
 ## Installing MetaOCaml on Mac with Homebrew
 
-See instructions [here](https://ocaml.org/docs/install.html#MacOSX) or just:
+See [OCaml installation instructions here](https://ocaml.org/docs/install.html#MacOSX) and [MetaOCaml installation instructions here](http://okmij.org/ftp/ML/MetaOCaml.html) or just:
 
 ```sh
 brew install ocaml
 brew install opam
+opam init  # yes, you do want to update files
+eval `opam config env`
 opam switch 4.01.0+BER
 ```
 
