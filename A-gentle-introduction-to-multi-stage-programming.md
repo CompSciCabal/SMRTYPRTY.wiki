@@ -15,5 +15,6 @@ See instructions [here](https://ocaml.org/docs/install.html#MacOSX) or just:
 
 ```sh
 brew install ocaml
+brew install opam
 opam switch 4.01.0+BER
 ```
