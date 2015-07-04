@@ -1,3 +1,5 @@
+http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf
+
 This is a practical paper, and it will help to follow along in MetaOCaml.  You will need to first install OCaml and its package manager, `opam`.
 
 ## Installing MetaOCaml on Debian/Ubuntu
