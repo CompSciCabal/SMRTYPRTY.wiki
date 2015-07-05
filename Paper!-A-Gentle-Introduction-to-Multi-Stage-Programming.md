@@ -23,6 +23,7 @@ opam switch 4.01.0+BER
 opam init  # yes, you do want to update files
 eval `opam config env`
 opam switch 4.01.0+BER  # this will take 78.3 times the age of the universe
+eval `opam config env`  # dann had to do this again after opam switch
 ```
 
 ## Installing MetaOCaml on Mac with Homebrew
