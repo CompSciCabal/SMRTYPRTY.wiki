@@ -42,3 +42,14 @@ eval `opam config env`  # i had to do this again after opam switch
 ## Installing MetaOCaml on gNewSense in a Faraday cage with a 60ft air gap and only a 5V battery in place of a keyboard
 
 Haha, you're on your own.
+
+## Installing MetaOCaml on Windows
+Gave up on this, but it seems doable just a bit arduous.
+
+* Use the [ocaml installer](http://protz.github.io/ocaml-installer/) to install cygwin and some binary builds of ocaml
+* Download the [Ocaml Source](http://caml.inria.fr/download.en.html)
+* Download the [BER MetaOCaml Patch](http://okmij.org/ftp/ML/MetaOCaml.html#install)
+* After installing cygwin and the binary build from the installer, you need to start following the instructions on the BER metaocaml page.
+* This is where I got to, some of the build tools don't get configured properly so to follow the steps you need to do some manual intervention.
+ - First you need to symlink all the i686-w64-mingw32 executables to normal ones, e.g. i686-w64-mingw32-gcc.exe to gcc.exe.
+ - Then there are still some build problems, I think you need to track down flexlink for windows and maybe adjust the configure script, it seems to have a problem regarding 8 byte integers. 
