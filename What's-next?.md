@@ -6,12 +6,13 @@
 - Moggi et al., [An Idealized MetaML: Simpler, and More Expressive](http://www.disi.unige.it/person/MoggiE/ftp/esop99.pdf)
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
-- maybe:
+- Taha, [A gentle introduction to multi-stage programming Part II](http://doc.effective-modeling.org/p/publications/journal/gttse07.pdf)
 - Kiselyov 2014, [The Design and Implementation of BER MetaOCaml](http://okmij.org/ftp/ML/MetaOCaml.html#ber-design)
 - Rompf and Odersky 2010, [Lightweight Modular Staging](http://delivery.acm.org/10.1145/2190000/2184345/p121-rompf.pdf)
 - Rompf et al 2015, [Go Meta!](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
 - Carette, Kiselyov and Shan 2009, [Finally Tagless, Partially Evaluated Tagless Staged Interpreters for Simpler Typed Languages](http://okmij.org/ftp/tagless-final/JFP.pdf) 
 - Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml and its semantics and implementation)
+- Taha, [DSL Implementation in MetaOCaml, Template Haskell, and C++](http://doc.effective-modeling.org/p/publications/journal/dspg04b.pdf)
 
 ### Types, polymorphism, and inference
 
