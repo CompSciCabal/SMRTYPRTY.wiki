@@ -1,5 +1,5 @@
 
-## Source material, by topic/month
+## Source material, by topic
 
 ### Metaprogramming: typed and staged
 
