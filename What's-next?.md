@@ -14,15 +14,6 @@
 - Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml and its semantics and implementation)
 - Taha, [DSL Implementation in MetaOCaml, Template Haskell, and C++](http://doc.effective-modeling.org/p/publications/journal/dspg04b.pdf)
 
-### Types, polymorphism, and inference
-
-- Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
-      - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
-      - Wadler, [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
-- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
-- Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
-- [Henk: a typed intermediate language](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=CE6EC8221EB07BBFC45AFABF141C10BD?doi=10.1.1.50.7152&rep=rep1&type=pdf)
-
 ### Metaprogramming: the tower of power
 
 - Wand and Friedman 1988, [The Mystery of the Tower Revealed: a Non-Reflective Description of the Reflective Tower](https://cs.au.dk/~hosc/local/LaSC-1-1-pp11-37.pdf)
@@ -31,6 +22,16 @@
 - Kohlbecker, Friedman, Felleisen, Duba 1986, [Hygenic Macro Expansion](http://www.cs.indiana.edu/ftp/techreports/TR194.pdf)
 - Flatt 2002, [Composable and Compilable Macros: You Want it When?](https://www.cs.utah.edu/plt/publications/macromod.pdf)
 - Flatt, Darais, Culpepper, Findler 2012, [Macros that work together](http://www.cs.utah.edu/plt/expmodel-6/)
+
+
+### Types, polymorphism, and inference
+
+- Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
+      - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
+      - Wadler, [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
+- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
+- Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
+- [Henk: a typed intermediate language](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=CE6EC8221EB07BBFC45AFABF141C10BD?doi=10.1.1.50.7152&rep=rep1&type=pdf)
 
 
 ### Types are propositions, programs are proofs
