@@ -1,16 +1,5 @@
-Todo: explore more 'pearl' style papers.
-
 
 ## Source material, by topic/month
-
-### Types, polymorphism, and inference
-
-- Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
-      - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
-      - Wadler, [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
-- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
-- Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
-- [Henk: a typed intermediate language](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=CE6EC8221EB07BBFC45AFABF141C10BD?doi=10.1.1.50.7152&rep=rep1&type=pdf)
 
 ### Metaprogramming: typed and staged
 
@@ -23,6 +12,15 @@ Todo: explore more 'pearl' style papers.
 - Rompf et al 2015, [Go Meta!](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
 - Carette, Kiselyov and Shan 2009, [Finally Tagless, Partially Evaluated Tagless Staged Interpreters for Simpler Typed Languages](http://okmij.org/ftp/tagless-final/JFP.pdf) 
 - Rémy, [Using, Understanding, and Unraveling the OCaml Language](http://caml.inria.fr/pub/docs/u3-ocaml/) (a good introduction to Ocaml and its semantics and implementation)
+
+### Types, polymorphism, and inference
+
+- Cardelli and Wegner, [On Understanding Types, Data Abstraction, and Polymorphism](http://phobos.ramapo.edu/~ldant/oop/cardelli_wegner.pdf)
+      - [The retract model of types paper](https://www.cs.ox.ac.uk/files/3287/PRG05.pdf) cited in section 3
+      - Wadler, [Theorems For Free](http://ttic.uchicago.edu/~dreyer/course/papers/wadler.pdf)
+- Cardelli, [Basic Polymorphic Typechecking](http://lucacardelli.name/Papers/BasicTypechecking.pdf)
+- Milner, [A Theory of Type Polymorphism in Programming](http://web.cs.wpi.edu/~cs4536/c12/milner-type-poly.pdf) (a "greatest of the great" PL paper)
+- [Henk: a typed intermediate language](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=CE6EC8221EB07BBFC45AFABF141C10BD?doi=10.1.1.50.7152&rep=rep1&type=pdf)
 
 ### Metaprogramming: the tower of power
 
