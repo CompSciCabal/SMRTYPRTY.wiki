@@ -11,6 +11,9 @@
 * [Building a Racket Webserver from Scratch] (http://docs.racket-lang.org/more/)
 * [Web Apps in Racket] (http://docs.racket-lang.org/continue/index.html)
 
+##Compilation
+* [Syntax Objects](http://docs.racket-lang.org/reference/syntax-model.html#%28part._stxobj-model%29)
+
 ##Introductions
 * [Quick Intro to Racket with Pictures] (http://docs.racket-lang.org/quick/index.html)
 
