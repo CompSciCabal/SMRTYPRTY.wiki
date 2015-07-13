@@ -15,7 +15,7 @@
 * [Quick Intro to Racket with Pictures] (http://docs.racket-lang.org/quick/index.html)
 
 ##Garbage Collection
-*[Plai module for teaching about gcs](http://docs.racket-lang.org/plai/plai-scheme.html)
+* [Plai module for teaching about gcs](http://docs.racket-lang.org/plai/plai-scheme.html)
 
 ##Research Topics
 * [Pycket: RPython meta-tracing Racket Interpreter](http://wphomes.soic.indiana.edu/jsiek/files/2014/04/pycket.pdf)
