@@ -10,10 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 9nd July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 3.4.2 (p303 - 316)
-  - Lecture [6A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6a-streams-part-1)
-  - Exercises: TBD
 - 16th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.5 - 3.5.1 (p316 - 326)
   - Lecture [6A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6a-streams-part-1)
@@ -106,4 +102,8 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 25th June @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.3.5 - 3.4.1 (p285 - 303)
   - Lecture N/A
+  - Exercises: TBD
+- 9nd July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.4.2 (p303 - 316)
+  - Lecture [6A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6a-streams-part-1)
   - Exercises: TBD
