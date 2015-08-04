@@ -5,8 +5,12 @@ The [SICPv2 reading group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Readin
 The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I) has been enshrined for posterity.
 
 --------------------------
+
+**August explorers explore augustly**
+* Aug 7: Oleg [The Design and Implementation of BER MetaOCaml](Paper! The Design and Implementation of BER MetaOCaml) :: [pdf](http://okmij.org/ftp/meta-programming/ber-design.pdf)
+
 **July Miranda ML MetaML MetaMetaML and MegaMetaML**
-* July ??: Taha et al, [DSL Implementation in MetaOCaml, Template Haskell, and C++](Paper! DSL Implementation in MetaOCaml and Template Haskell and Cpp) ([pdf](http://doc.effective-modeling.org/p/publications/journal/dspg04b.pdf))
+* July 31: Taha et al, [DSL Implementation in MetaOCaml, Template Haskell, and C++](Paper! DSL Implementation in MetaOCaml and Template Haskell and Cpp) ([pdf](http://doc.effective-modeling.org/p/publications/journal/dspg04b.pdf))
 * July 24: Taha, [A gentle introduction to multi-stage programming Part II part II](Paper! A gentle introduction to multi-stage programming part II) ([pdf](http://doc.effective-modeling.org/p/publications/journal/gttse07.pdf))
 * July 17: Taha, [A gentle introduction to multi-stage programming Part II](Paper! A gentle introduction to multi-stage programming part II) ([pdf](http://doc.effective-modeling.org/p/publications/journal/gttse07.pdf))
 * July 10: Taha, [A gentle introduction to multi-stage programming Part I](Paper! A gentle introduction to multi-stage programming) ([pdf](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf))
