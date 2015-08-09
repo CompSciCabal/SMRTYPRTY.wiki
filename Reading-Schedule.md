@@ -7,8 +7,8 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 --------------------------
 
 **August explorers explore augustly**
-* Aug 14: Rompf et al [Go Meta!](Paper! Go Meta!) :: [pdf](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
-* Aug 7: Oleg [The Design and Implementation of BER MetaOCaml](Paper! The Design and Implementation of BER MetaOCaml) :: [pdf](http://okmij.org/ftp/meta-programming/ber-design.pdf)
+* Aug 14: Rompf et al, [Go Meta!](Paper! Go Meta!) :: [pdf](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
+* Aug 7: Oleg, [The Design and Implementation of BER MetaOCaml](Paper! The Design and Implementation of BER MetaOCaml) :: [pdf](http://okmij.org/ftp/meta-programming/ber-design.pdf)
 
 **July Miranda ML MetaML MetaMetaML and MegaMetaML**
 * July 31: Taha et al, [DSL Implementation in MetaOCaml, Template Haskell, and C++](Paper! DSL Implementation in MetaOCaml and Template Haskell and Cpp) ([pdf](http://doc.effective-modeling.org/p/publications/journal/dspg04b.pdf))
