@@ -10,13 +10,43 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 23rd July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 3.5.2 (p326 - 346)
-  - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
+- 3rd September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.0 - 4.1.2 (p359 - 376 [17 pages]) 
+  - Lecture [7A](https://www.youtube.com/watch?v=0m6hoOelZH8&index=13&list=PLB63C06FAF154F047)
   - Exercises: TBD
-- 30th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 3.5.4 - 3.5.5 (p346 - 359)
-  - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
+- 10th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.1.3 - 4.1.5 (p376 - 388 [12 pages]) 
+  - Lecture [7A](https://www.youtube.com/watch?v=0m6hoOelZH8&index=13&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 17th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.1.6 - 4.2.1 (p388 - 401 [13 pages]) 
+  - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 24th September - **No Meeting due to Strangeloop 2015**
+- 1st October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.2.2 - 4.3.1 (p401 - 418 [17 pages]) 
+  - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 8th October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.3.2 - 4.3.3 (p418 - 438 [20 pages]) 
+  - Lecture [8A](https://www.youtube.com/watch?v=cyVXjnFL2Ps&index=15&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+  - **Note**: This section is pretty dense, so it might be done over 2 weeks
+- 15th October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.4 - 4.4.1 (p438 - 453 [15 pages]) 
+  - Lecture [8A](https://www.youtube.com/watch?v=cyVXjnFL2Ps&index=15&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 22nd October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.4.2 - 4.4.3 (p453 - 468 [15 pages]) 
+  - Lecture [8A](https://www.youtube.com/watch?v=cyVXjnFL2Ps&index=15&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 29th October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.4.4 - 4.4.4.5 (p468 - 482 [14 pages]) 
+  - Lecture [8B](https://www.youtube.com/watch?v=R3uRidfSpc4&index=16&list=PLB63C06FAF154F047) 
+  - Exercises: TBD
+- 5th November @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.4.4.6 - End of Chapter (p482 - 490 [8 pages]) 
+  - Lecture [8B](https://www.youtube.com/watch?v=R3uRidfSpc4&index=16&list=PLB63C06FAF154F047) 
   - Exercises: TBD
 
 ## Past Meetings
@@ -106,4 +136,12 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 16th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.5 - 3.5.1 (p316 - 326)
   - Lecture [6A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6a-streams-part-1)
+  - Exercises: TBD
+- 23rd July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.5.2 (p326 - 346)
+  - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
+  - Exercises: TBD
+- 30th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 3.5.4 - 3.5.5 (p346 - 359)
+  - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
   - Exercises: TBD
