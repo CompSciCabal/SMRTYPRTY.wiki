@@ -7,6 +7,8 @@ The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Sch
 --------------------------
 
 **August explorers explore augustly**
+* Aug 28: Break
+* Aug 21: Go Meta! recap; Show & Tell; celebration and potluck!
 * Aug 14: Rompf et al, [Go Meta!](Paper! Go Meta!) :: [pdf](https://www.dropbox.com/s/6m5x71kk0ak7f6f/rompf-snapl15.pdf?dl=0)
 * Aug 7: Oleg, [The Design and Implementation of BER MetaOCaml](Paper! The Design and Implementation of BER MetaOCaml) :: [pdf](http://okmij.org/ftp/meta-programming/ber-design.pdf)
 
