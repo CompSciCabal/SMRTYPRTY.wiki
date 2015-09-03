@@ -1,5 +1,9 @@
 This is the reading schedule for the CS Cabal Friday night meeting. Events listed below are hosted at Bento Miso at 6:30pm unless otherwise specified.
 
+We're currently [reading PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-reading-schedule).
+
+--------------------------
+
 The [SICPv2 reading group](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II) has its own scheduling page.
 
 The [SICPv1 schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I) has been enshrined for posterity.
