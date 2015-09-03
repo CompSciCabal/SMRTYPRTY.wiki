@@ -2,7 +2,7 @@
 
 ##### Schedules
 
-The [classic Friday night meetings](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule). We're been reading papers since the conclusion of the first iteration of SICP, and are now about to commence our next book, [Practical Foundations for Programming Languages]().
+The [classic Friday night meetings](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule). We're been reading papers since the conclusion of the first iteration of SICP, and are now about to commence our next book, [Practical Foundations for Programming Languages](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-reading-schedule).
 
 We're also [reading SICP again](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II), because it was so much fun the first time!
 
