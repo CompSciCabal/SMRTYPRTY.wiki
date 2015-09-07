@@ -1,6 +1,6 @@
 ### Friday night reading group
 
-**Currently reading**: [PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-reading-schedule)
+**Currently reading**: [PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-PFPL)
 
 We usually meet at Bento Miso at 6:30pm, but check the schedule to be sure.
 
