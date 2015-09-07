@@ -14,4 +14,4 @@ We usually meet at Shopify at 6:30pm, but check the schedule to be certain.
 
 ### Code of Conduct
 
-Our Friday night meetings at Bento Miso fall under the [Miso Code of Conduct](https://bentomiso.zendesk.com/hc/en-us/articles/201812303-Code-of-Conduct). That same Code of Conduct also applies to all CS Cabal meetings, regardless of where they occur. In addition to the points of contact on the Miso Code of Conduct page you can also contact Dann Toliver (416-731-8610).
+All of our meetings take place under the [Bento Miso Code of Conduct](https://bentomiso.zendesk.com/hc/en-us/articles/201812303-Code-of-Conduct). In addition to the points of contact on the Miso Code of Conduct page you can also contact Dann Toliver (416-731-8610).
