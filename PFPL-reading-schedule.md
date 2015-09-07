@@ -1,4 +1,4 @@
-We're starting Robert Harper's [Practical Foundations for Programming Languages](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)! We meet every Friday night at Bento Miso at 6:30pm unless otherwise specified. Come and join us!
+We're starting Robert Harper's [Practical Foundations for Programming Languages](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)! We'll meet every Friday night at [Bento Miso](https://bentomiso.com) at 6:30pm unless otherwise specified. Come and join us!
 
 If you can't attend in person but would like to read along, we have a Slack channel where we can discuss solutions to problems without spoiling them for future readers, and a google group where you can ask help from a wider audience. Our Slack is quite lively, so that's a great place to ask questions, achieve confusion, and help other readers. If there's enough remote interest we'll set up a weekly google hangout as well.
 
