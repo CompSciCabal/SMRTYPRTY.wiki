@@ -6,4 +6,4 @@
 
 ## Notes
 
-- [Chapter 1](/pfpl/chapter-1-notes)
+- [Chapter 1](/CompSciCabal/SMRTYPRTY/wiki/Chapter-1)
