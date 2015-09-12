@@ -13,4 +13,4 @@
 
 ## Errata
 
-- [Chapter 1](/CompSciCabal/SMRTYPRTY/wiki/Chapter-1-Errata)
+- [Chapter 1](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Errata---Chapter-1)
