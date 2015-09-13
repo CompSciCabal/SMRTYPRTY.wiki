@@ -4,8 +4,11 @@ If you can't attend in person but would like to read along, we have a Slack chan
 
 We're starting with the Part One of PFPL, but the math is quite dense and it will make a lot more sense after we've finished later sections. Part One can be a "steep climb" by Harper's own admission, but we'll take it in stages, and the rest should be much gentler. So if it doesn't make sense don't despair, we'll just pick up what we need and circle back later to understand it better. ^_^
 
+
+**September 18th**
+* Sections 4.1 and 4.2. There's a lot of notation here -- let's all work together in the Slack channel to try to understand all the symbols before the meeting, so we can talk about semantics instead of syntax. :)
+
+
 **September 11th**
 * Introductions, logistics, scheduling, motivation, _&c._
-* Chapter 1.1.  The idea here is that programs (code) are really tree-shaped; in the next section we'll develop techniques to reason about tree-shaped objects.  Don't worry if you don't understand everything yet!
-
-For the next week, we'll probably skip into chapter 2 and maybe a bit of 4 rather than get bogged down in the finer points of binding and substitution ...
+* Section 1.1.  The idea here is that programs (code) are really tree-shaped; in the next section we'll develop techniques to reason about tree-shaped objects.  Don't worry if you don't understand everything yet!
