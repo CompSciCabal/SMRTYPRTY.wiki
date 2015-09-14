@@ -8,7 +8,7 @@
 
 ## Notes
 
-- [Chapter 1](/CompSciCabal/SMRTYPRTY/wiki/PFPL-1)
+- [Chapter 1](PFPL-1)
 
 ## Errata
 
