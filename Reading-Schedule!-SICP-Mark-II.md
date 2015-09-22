@@ -10,18 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 3rd September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 4.0 - 4.1.2 (p359 - 376 [17 pages]) 
-  - Lecture [7A](https://www.youtube.com/watch?v=0m6hoOelZH8&index=13&list=PLB63C06FAF154F047)
-  - Exercises: TBD
-- 10th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 4.1.3 - 4.1.5 (p376 - 388 [12 pages]) 
-  - Lecture [7A](https://www.youtube.com/watch?v=0m6hoOelZH8&index=13&list=PLB63C06FAF154F047)
-  - Exercises: TBD
-- 17th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 4.1.6 - 4.2.1 (p388 - 401 [13 pages]) 
-  - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
-  - Exercises: TBD
 - 24th September - **No Meeting due to Strangeloop 2015**
 - 1st October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 4.2.2 - 4.3.1 (p401 - 418 [17 pages]) 
@@ -144,4 +132,16 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 - 30th July @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 3.5.4 - 3.5.5 (p346 - 359)
   - Lecture [6B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/6b-streams-part-2)
+  - Exercises: TBD
+- 3rd September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.0 - 4.1.2 (p359 - 376 [17 pages]) 
+  - Lecture [7A](https://www.youtube.com/watch?v=0m6hoOelZH8&index=13&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 10th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.1.3 - 4.1.5 (p376 - 388 [12 pages]) 
+  - Lecture [7A](https://www.youtube.com/watch?v=0m6hoOelZH8&index=13&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 17th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.1.6 - 4.2.1 (p388 - 401 [13 pages]) 
+  - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
   - Exercises: TBD
