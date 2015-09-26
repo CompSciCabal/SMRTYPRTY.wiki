@@ -1,6 +1,7 @@
 ## Useful Links
 
 - [PDF of the Book](http://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
+- [Our own errata collection](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-errata)
 - [Current CMU grad course](http://www.cs.cmu.edu/~rwh/courses/typesys/)
 - [Notation Cheat Sheet](/CompSciCabal/SMRTYPRTY/wiki/PFPL-Notation-Cheat-Sheet)
 - [Reading Schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-PFPL)
