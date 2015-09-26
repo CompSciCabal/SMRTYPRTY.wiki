@@ -10,8 +10,3 @@
 ## Notes
 
 - [Chapter 1](PFPL-1)
-
-## Errata
-
-- [Chapter 1](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Errata---Chapter-1)
-- [Chapter 2](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Errata---Chapter-2)
