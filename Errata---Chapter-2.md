@@ -1,1 +1,0 @@
-* In the proof of Lemma 2.1, p. 17, `P(a nat)` should be `P(a)` (the formalism has changed since the 1st edition).
