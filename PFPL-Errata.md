@@ -6,6 +6,10 @@ If typographic errors are found in the PFPL, post them here.
 - the first sentences in the 1st and 3rd paragraphs of 1.1 (p.4) are basically the same, and similarly for the first sentences of the 1st and 4th paragraphs of 1.2.
 - Delete the apostrophe in "it's fresh counterpart", p.8.
 
+### Chapter 2
+
+- In the proof of Lemma 2.1, p. 17, P(a nat) should be P(a) (the formalism has changed since the 1st edition).
+
 ### Chapter 5
 
 - Inconsistent notation for the judgement of equality of natural numbers between the first table in chapter 2.1, the definition of `is` in chapter 2, and rule 5.4(a).  Also, something else seems wrong since `is` expresses structural equality on naturals and the presence of `+` rules out the possibility of equality.  Is `n1 + n2 is n nat` a _different_ (3-place) judgement that hasn't been defined before?
