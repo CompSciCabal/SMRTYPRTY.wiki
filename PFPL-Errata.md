@@ -14,3 +14,11 @@ If typographic errors are found in the PFPL, post them here.
 
 - Inconsistent notation for the judgement of equality of natural numbers between the first table in chapter 2.1, the definition of `is` in chapter 2, and rule 5.4(a).  Also, something else seems wrong since `is` expresses structural equality on naturals and the presence of `+` rules out the possibility of equality.  Is `n1 + n2 is n nat` a _different_ (3-place) judgement that hasn't been defined before?
 - First line of p. 44: `P(e |-> e')`: this is the first edition formalism, when properties take judgements, not `ast`s.
+
+### Chapter 12
+
+- Exercise 12.3: 'constructive propositional forms a Heyting algebra' is missing the word 'logic'.
+
+### Chapter 13
+
+- Exercise 13.1 assumes the reader has already completed exercise 30.2!  Also, 'inhabited your solution' should be 'inhabited in your solution'.
