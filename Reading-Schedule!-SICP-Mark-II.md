@@ -10,11 +10,6 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 # Schedule
 
-- 24th September - **No Meeting due to Strangeloop 2015**
-- 1st October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
-  - Section 4.2.2 - 4.3.1 (p401 - 418 [17 pages]) 
-  - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
-  - Exercises: TBD
 - 8th October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 4.3.2 - 4.3.3 (p418 - 438 [20 pages]) 
   - Lecture [8A](https://www.youtube.com/watch?v=cyVXjnFL2Ps&index=15&list=PLB63C06FAF154F047)
@@ -143,5 +138,10 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
   - Exercises: TBD
 - 17th September @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
   - Section 4.1.6 - 4.2.1 (p388 - 401 [13 pages]) 
+  - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
+  - Exercises: TBD
+- 24th September - **No Meeting due to Strangeloop 2015**
+- 1st October @ 1830hrs at Shopify (4th floor, 80 Spadina Ave, Toronto)
+  - Section 4.2.2 - 4.3.1 (p401 - 418 [17 pages]) 
   - Lecture [7B](https://www.youtube.com/watch?v=t5EI5fXX8K0&index=14&list=PLB63C06FAF154F047)
   - Exercises: TBD
