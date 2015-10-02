@@ -1,6 +1,6 @@
 We're starting Robert Harper's [Practical Foundations for Programming Languages](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf). 
 
-Useful things can be found [here](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-And-Related-Arcana)
+Useful things can be found [here](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-And-Related-Arcana).
 
 We'll meet every Friday night at [Bento Miso](https://bentomiso.com) at 6:30pm unless otherwise specified. Come and join us!
 
