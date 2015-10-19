@@ -13,7 +13,12 @@ If typographic errors are found in the PFPL, post them here.
 ### Chapter 5
 
 - Inconsistent notation for the judgement of equality of natural numbers between the first table in chapter 2.1, the definition of `is` in chapter 2, and rule 5.4(a).  Also, something else seems wrong since `is` expresses structural equality on naturals and the presence of `+` rules out the possibility of equality.  Is `n1 + n2 is n nat` a _different_ (3-place) judgement that hasn't been defined before?
+- First paragraph of 5.3: add a comma after "The judgement e val".
 - Second paragraph of 5.4: script X should be x-> (otherwise no fresh vars available?)
+
+### Chapter 9
+
+- First line of 9.5: delete extra "Gödel".
 
 ### Chapter 12
 
