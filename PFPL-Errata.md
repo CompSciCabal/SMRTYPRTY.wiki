@@ -16,6 +16,10 @@ If typographic errors are found in the PFPL, post them here.
 - First paragraph of 5.3: add a comma after "The judgement e val".
 - Second paragraph of 5.4: script X should be x-> (otherwise no fresh vars available?)
 
+### Chapter 8
+
+- p. 68: 'eevaluation' ...
+
 ### Chapter 9
 
 - First line of 9.5: delete extra "Gödel".
