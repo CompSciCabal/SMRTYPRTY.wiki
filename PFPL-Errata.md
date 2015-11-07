@@ -23,6 +23,7 @@ If typographic errors are found in the PFPL, post them here.
 ### Chapter 9
 
 - First line of 9.5: delete extra "Gödel".
+- Add a '.' to the end of theorem 9.3.
 
 ### Chapter 12
 
