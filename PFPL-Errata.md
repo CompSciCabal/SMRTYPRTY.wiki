@@ -1,4 +1,4 @@
-If typographic errors are found in the PFPL, post them here.
+If typographic (or other) errors are found in the PFPL, post them here.
 
 ### Chapter 1
 
