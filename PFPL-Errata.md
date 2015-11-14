@@ -25,6 +25,10 @@ If typographic errors are found in the PFPL, post them here.
 - First line of 9.5: delete extra "Gödel".
 - Add a '.' to the end of theorem 9.3.
 
+### Chapter 10
+
+- Definition of `e'` in terms of `iter` (first equation in 10.3): concrete and abstract syntax are mixed.
+
 ### Chapter 12
 
 - Exercise 12.3: 'constructive propositional forms a Heyting algebra' is missing the word 'logic'.
