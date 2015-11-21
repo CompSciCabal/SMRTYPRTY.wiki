@@ -29,9 +29,10 @@ If typographic (or other) errors are found in the PFPL, post them here.
 
 - Definition of `e'` in terms of `iter` (first equation in 10.3): concrete and abstract syntax are mixed.
 
-### Chapter 11.3.3
+### Chapter 11
 
-- "... all possible (...) unicode of characters ... " -> "... all possible (...) unicode characters ..."
+- Section 11.2: 'When I = {l_1, l_2, ..., l_n}' should be 'When I = {i_1, ..., i_n}'.  'the class l_i' should be 'the class i_j'.
+- Section 11.3.3, last paragraph: "... all possible Unicode (...) of characters ... " -> "... all possible Unicode (...) characters ..."
 
 ### Chapter 12
 
