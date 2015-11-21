@@ -29,6 +29,10 @@ If typographic (or other) errors are found in the PFPL, post them here.
 
 - Definition of `e'` in terms of `iter` (first equation in 10.3): concrete and abstract syntax are mixed.
 
+### Chapter 11.3.3
+
+- "... all possible (...) unicode of characters ... " -> "... all possible (...) unicode characters ..."
+
 ### Chapter 12
 
 - Exercise 12.3: 'constructive propositional forms a Heyting algebra' is missing the word 'logic'.
