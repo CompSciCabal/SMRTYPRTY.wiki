@@ -8,16 +8,16 @@ Doing the problems is sometimes preferable on paper, if you like this method, do
 
 The sections covered are in parentheses after the title. Assume that all the exercises are fair game unless there's a particular note to the contrary.
 
-* Feb 15: [The Elements of Programming]() (1.1)
-* Feb 22: [Procedures and the Processes They Generate]() (1.2)
-* Feb 29: [Formulating Abstractions with Higher Order Procedures]() (1.3)
-* Mar 07: [Data Abstraction]() (1.3.4 & 2.1.1 & 2.1.2 & 2.1.3)
-* Mar 14: [Interval Arithmetic]() (2.1.4)
-* Mar 21: [Hierarchical Structures]() (2.2.1 & 2.2.2)
+* Feb 15: [The Elements of Programming]() (1.1) [Lecture 1A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/1a-overview-and-introduction-to-lisp)
+* Feb 22: [Procedures and the Processes They Generate]() (1.2) [Lecture 1B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/1b-procedures-and-processes-substitution-model)
+* Feb 29: [Formulating Abstractions with Higher Order Procedures]() (1.3) [Lecture 2A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2a-higher-order-procedures)
+* Mar 07: [Data Abstraction]() (1.3.4 & 2.1.1 & 2.1.2 & 2.1.3) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
+* Mar 14: [Interval Arithmetic]() (2.1.4) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
+* Mar 21: [Hierarchical Structures]() (2.2.1 & 2.2.2) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
 * Mar 28: Easter Break
-* Apr 04: [Sequences as Conventional Interfaces]() (2.2.3)
-* Apr 11: [A Picture Language]() (2.2.4)
-* Apr 18: [Symbolic Differentiation]() (2.3.1 & 2.3.2)
+* Apr 04: [Sequences as Conventional Interfaces]() (2.2.3) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
+* Apr 11: [A Picture Language]() (2.2.4) [Lecture 3A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3a-henderson-escher-example)
+* Apr 18: [Symbolic Differentiation]() (2.3.1 & 2.3.2) [Lecture 3B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/3b-symbolic-differentiation-quotation)
 * Apr 25: [Representing Sets]() (2.3.3)
 * May 02: [Huffman Encoding]() (2.3.4) [11 & 6]
 * May 09: [Data Representations]() (2.4) [24 & 4]
