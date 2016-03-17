@@ -15,7 +15,7 @@ The video lectures are matched with the first edition of the book, so they don't
 * Feb 29: [Procedures and the Processes They Generate - Part 2]() (1.2)
 * Mar 07: [Formulating Abstractions with Higher Order Procedures - Part 1]() (1.3) [Lecture 2A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2a-higher-order-procedures)
 * Mar 14: [Formulating Abstractions with Higher Order Procedures - Part 2]() (1.3) [Lecture 2A](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2a-higher-order-procedures)
-* Mar 21: [Data Abstraction]() (1.3.4 & 2.1.1 & 2.1.2 & 2.1.3) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
+* Mar 21: [Data Abstraction]() (2.1.1 & 2.1.2 & 2.1.3) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
 * Mar 28: Easter Break
 * Apr 04: [Interval Arithmetic]() (2.1.4) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
 * Apr 11: [Hierarchical Structures]() (2.2.1 & 2.2.2) [Lecture 2B](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-001-structure-and-interpretation-of-computer-programs-spring-2005/video-lectures/2b-compound-data)
