@@ -41,3 +41,9 @@ If typographic (or other) errors are found in the PFPL, post them here.
 ### Chapter 13
 
 - Exercise 13.1 assumes the reader has already completed exercise 30.2!  Also, 'inhabited your solution' should be 'inhabited in your solution'.
+
+### Chapter 32
+
+- Page 291 fourth line: unbound sigma should be unbound mu
+- Page 289: "variables is intolerable" => "variables are intolerable"
+- Appendix A: `psi(v)` should be `psi(u)` in the function definition
