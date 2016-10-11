@@ -264,17 +264,15 @@ Some stuff for {typed, staged} metaprogramming:
 - Taha, [MetaML and multi-stage programming with explicit annotations](http://www.cs.rice.edu/~taha/publications/journal/tcs00.pdf)
 - Taha, [A gentle introduction to multi-stage programming](http://www.cs.rice.edu/~taha/publications/journal/dspg04a.pdf) (you can use the Ocaml package manager, `opam`, to install MetaOcaml: `opam switch 4.01.0+BER`)
 
-For books, I'll restrict myself to exactly five choices:
+Books (updated for post-PFPL):
 
-- Harper, [Practical foundations for programming languages, 2nd ed.](https://www.cs.cmu.edu/~rwh/plbook/2nded.pdf)
+- Nielson and Nielson, Principles of Program Analysis.  (A bit of a joke: it's (per a suggestion of Leo) a PL book that's harder than Harper's, and also a compiler book of sorts.  Probably too hard, but at least more of a textbook and less of a monograph.)
 - Nordström, Petersson, and Smith, [Programming in Martin-Löf's Type Theory](http://www.cse.chalmers.se/research/group/logic/book/book.pdf)
-- Goldreich, Computational Complexity: A Conceptual Perspective
-- Nielson and Nielson, Principles of Program Analysis
-- Appel, Modern Compiler Implementation in ML
+- Sedgewick, Analysis of Algorithms.  Lots of nice math, few algorithms.
+- Blum, Hopcroft, and Kannan.  [Foundations of Data Science](https://www.cs.cornell.edu/jeh/book2016June9.pdf).  (Note the "foundations"...)
+- Harrison, Handbook of Practical Logic and Automated Reasoning.  (Logic and logic programming; uses Ocaml.  Ebook available through Toronto Public Library, if that matters ...)
 
-(Books already read from earlier versions of this list: 1)
-
-I also support other books by Appel, as well as CTM (provided it can be finished in finite time...).
+I previously had some computation and compiler books here, but some people have already studied those subjects ...
 
 ### Tim
 
