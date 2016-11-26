@@ -47,3 +47,7 @@ If typographic (or other) errors are found in the PFPL, post them here.
 - Page 291 fourth line: unbound sigma should be unbound mu
 - Page 289: "variables is intolerable" => "variables are intolerable"
 - Appendix A: `psi(v)` should be `psi(u)` in the function definition
+
+### Chapter 43
+
+- Page 413 (section 43.5) line 4: `c2 : k` (pronounced "c2 has type kappa") should be `c2 :: k` (pronounced "c2 has kind kappa")
