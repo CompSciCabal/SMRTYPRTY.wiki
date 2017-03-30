@@ -12,6 +12,12 @@ May 2017:
 * [Type Systems for Optimizing Stack-based Code](http://set.ee/publications/bytecode07.pdf)
 * [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 
+June 2017:
+* Comparing approaches to generic programming in Haskell
+* [Practical Coinduction?](https://www.cs.cornell.edu/~kozen/papers/Structural.pdf)
+* [Stealthy Dopant Level Hardware Trojans](http://sharps.org/wp-content/uploads/BECKER-CHES.pdf)
+* [Theorems For Free](https://people.mpi-sws.org/~dreyer/tor/papers/wadler.pdf)
+
 We usually meet at Bento Miso at 6:30pm, but check the schedule to be sure.
 
 We previously read:
