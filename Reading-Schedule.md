@@ -1,10 +1,23 @@
 ### Friday night reading group
 
-**Currently reading**: [PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-PFPL) ([Also Useful](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-And-Related-Arcana))
+April 2017:
+* April 7: [Type Systems As Macros](http://www.ccs.neu.edu/home/stchang/pubs/ckg-popl2017.pdf)
+* April 14: [Geometric Approach to tracking mechanical motion](http://authors.library.caltech.edu/28008/1/97-03.pdf)
+* April 21: [Stream fusion: from lists to streams to nothing at all](http://fun.cs.tufts.edu/stream-fusion.pdf)
+* April 28: [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.doc.ic.ac.uk/~cristic/papers/klee-osdi-08.pdf)
+
+May 2017:
+* [Out of the Tar Pit](https://github.com/papers-we-love/papers-we-love/blob/master/design/out-of-the-tar-pit.pdf)
+* [Incommensurability](http://www.dreamsongs.com/Files/Incommensurability.pdf)
+* [Type Systems for Optimizing Stack-based Code](http://set.ee/publications/bytecode07.pdf)
+* [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 
 We usually meet at Bento Miso at 6:30pm, but check the schedule to be sure.
 
-We previously read [computer science papers](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-Papers-2015) and [SICP](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I).
+We previously read:
+    * [PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-PFPL) ([Also Useful](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-And-Related-Arcana))
+    * [computer science papers](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-Papers-2015)
+    * [SICP](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I).
 
 ### Thursday night reading group
 
