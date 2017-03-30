@@ -15,9 +15,9 @@ May 2017:
 We usually meet at Bento Miso at 6:30pm, but check the schedule to be sure.
 
 We previously read:
-    * [PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-PFPL) ([Also Useful](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-And-Related-Arcana))
-    * [computer science papers](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-Papers-2015)
-    * [SICP](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I).
+* [PFPL](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-PFPL) ([Also Useful](https://github.com/CompSciCabal/SMRTYPRTY/wiki/PFPL-And-Related-Arcana))
+* [computer science papers](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-Papers-2015)
+* [SICP](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-I).
 
 ### Thursday night reading group
 
