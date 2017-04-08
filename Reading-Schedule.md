@@ -1,8 +1,7 @@
 ### Friday night reading group
 
 April 2017:
-* April 7: [Type Systems As Macros](http://www.ccs.neu.edu/home/stchang/pubs/ckg-popl2017.pdf)
-
+* April 7: <s>[Type Systems As Macros](http://www.ccs.neu.edu/home/stchang/pubs/ckg-popl2017.pdf)</s>
 * April 14: [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.doc.ic.ac.uk/~cristic/papers/klee-osdi-08.pdf)
 * April 21: [Stream fusion: from lists to streams to nothing at all](http://fun.cs.tufts.edu/stream-fusion.pdf)
 * April 28: [Geometric Approach to tracking mechanical motion](http://authors.library.caltech.edu/28008/1/97-03.pdf)
