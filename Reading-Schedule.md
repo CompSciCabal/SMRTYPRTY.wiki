@@ -7,10 +7,10 @@ April 2017:
 * April 28: <s>[Geometric Approach to tracking mechanical motion](http://authors.library.caltech.edu/28008/1/97-03.pdf)</s>
 
 May 2017:
-* [Out of the Tar Pit](https://github.com/papers-we-love/papers-we-love/blob/master/design/out-of-the-tar-pit.pdf)
-* [Incommensurability](http://www.dreamsongs.com/Files/Incommensurability.pdf)
-* [Type Systems for Optimizing Stack-based Code](http://set.ee/publications/bytecode07.pdf)
-* [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
+* May 5: [Incommensurability](http://www.dreamsongs.com/Files/Incommensurability.pdf)
+* May 12: [Out of the Tar Pit](https://github.com/papers-we-love/papers-we-love/blob/master/design/out-of-the-tar-pit.pdf)
+* May 19: [Type Systems for Optimizing Stack-based Code](http://set.ee/publications/bytecode07.pdf)
+* May 26: [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 
 June 2017:
 * Comparing approaches to generic programming in Haskell
