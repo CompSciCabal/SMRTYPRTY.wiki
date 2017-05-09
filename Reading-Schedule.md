@@ -27,9 +27,9 @@ We previously read:
 
 ### Thursday night reading group
 
-**Currently reading**: [SICP](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule!-SICP-Mark-II)
+**Currently reading**: [SICP](https://www.meetup.com/SICP-TO/)
 
-We usually meet at Shopify at 6:30pm, but check the schedule to be certain.
+We usually meet at Continuous Labs at 6:30pm, but signup at the above link and check the schedule there.
 
 ### Code of Conduct
 
