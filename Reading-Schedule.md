@@ -1,10 +1,12 @@
 ### Friday night reading group
+June 2017:
+* June 9: Leo "On the expressive power of programming languages" paper
+* June 16: Scott Opt: A Domain Specific Language for Non-linear Least Squares Optimization in Graphics and Imaging paper
+* June 23: Dann The Mystery of the Tower Revealed paper
+* June 30 Leo "Stealthy Dopant Level Hardware Trojans" paper
 
-April 2017:
-* April 7: [Type Systems As Macros](http://www.ccs.neu.edu/home/stchang/pubs/ckg-popl2017.pdf)
-* April 14: [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.doc.ic.ac.uk/~cristic/papers/klee-osdi-08.pdf)
-* April 21: [Stream fusion: from lists to streams to nothing at all](http://fun.cs.tufts.edu/stream-fusion.pdf)
-* April 28: [Geometric Approach to tracking mechanical motion](http://authors.library.caltech.edu/28008/1/97-03.pdf)
+---------------------------
+
 
 May 2017:
 * May 5: [Incommensurability](http://www.dreamsongs.com/Files/Incommensurability.pdf)
@@ -12,11 +14,13 @@ May 2017:
 * May 19: [Type Systems for Optimizing Stack-based Code](http://set.ee/publications/bytecode07.pdf)
 * May 26: [μKanren](http://webyrd.net/scheme-2013/papers/HemannMuKanren2013.pdf)
 
-June 2017:
-* Comparing approaches to generic programming in Haskell
-* [Practical Coinduction?](https://www.cs.cornell.edu/~kozen/papers/Structural.pdf)
-* [Stealthy Dopant Level Hardware Trojans](http://sharps.org/wp-content/uploads/BECKER-CHES.pdf)
-* [Theorems For Free](https://people.mpi-sws.org/~dreyer/tor/papers/wadler.pdf)
+April 2017:
+* April 7: [Type Systems As Macros](http://www.ccs.neu.edu/home/stchang/pubs/ckg-popl2017.pdf)
+* April 14: [KLEE: Unassisted and Automatic Generation of High-Coverage Tests for Complex Systems Programs](https://www.doc.ic.ac.uk/~cristic/papers/klee-osdi-08.pdf)
+* April 21: [Stream fusion: from lists to streams to nothing at all](http://fun.cs.tufts.edu/stream-fusion.pdf)
+* April 28: [Geometric Approach to tracking mechanical motion](http://authors.library.caltech.edu/28008/1/97-03.pdf)
+
+------------------------------
 
 We usually meet at Bento Miso at 6:30pm, but check the schedule to be sure.
 
