@@ -1,9 +1,9 @@
 ### Friday night reading group
 June 2017:
-* June 9: [On the expressive power of programming languages](http://www.sciencedirect.com/science/article/pii/016764239190036W) -- Leo
-* June 16: [Opt: A Domain Specific Language for Non-linear Least Squares Optimization in Graphics and Imaging](https://arxiv.org/pdf/1604.06525.pdf) -- Scott
-* June 23: [The Mystery of the Tower Revealed](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) -- Dann
-* June 30 [Stealthy Dopant Level Hardware Trojans](http://sharps.org/wp-content/uploads/BECKER-CHES.pdf) -- Leo
+* **June 9**: [On the expressive power of programming languages](http://www.sciencedirect.com/science/article/pii/016764239190036W) _(Leo)_
+* **June 16**: [Opt: A Domain Specific Language for Non-linear Least Squares Optimization in Graphics and Imaging](https://arxiv.org/pdf/1604.06525.pdf) _(Scott)_
+* **June 23**: [The Mystery of the Tower Revealed](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
+* **June 30**: [Stealthy Dopant Level Hardware Trojans](http://sharps.org/wp-content/uploads/BECKER-CHES.pdf) _(Leo)_
 
 ---------------------------
 
