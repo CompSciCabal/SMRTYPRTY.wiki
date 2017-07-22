@@ -1,16 +1,26 @@
 ## Friday night reading group
 
-### June 2017
-* **June 9**: [On the expressive power of programming languages](http://www.sciencedirect.com/science/article/pii/016764239190036W) _(Leo)_
-* **June 16**: [On the expressive power of programming languages](http://www.sciencedirect.com/science/article/pii/016764239190036W) again
-* **June 23**: [The Design of Terralang](http://terralang.org/snapl-devito.pdf) _(Scott)_
-* **June 30**: [The Mystery of the Tower Revealed 1](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
-* **July 7**: [The Mystery of the Tower Revealed 2](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
-* **June 14**: [The Mystery of the Tower Revealed 3](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
-* **July 21**: [Stealthy Dopant Level Hardware Trojans](http://sharps.org/wp-content/uploads/BECKER-CHES.pdf) _(Leo)_
+### July-August 2017
+* **July 28**: [Breaking through the normalization barrier: a self-interpreter for F-omega](https://github.com/CompSciCabal/SMRTYPRTY/issues/52) _(Ben)_
+* **August 4**: [Practical Coinduction?](https://github.com/CompSciCabal/SMRTYPRTY/issues/26) _(Dann)_
+* **August 11**: [The Imitation Game](https://github.com/CompSciCabal/SMRTYPRTY/issues/45) _(Scott)_
+* **August 18**: [Hygienic Resugaring of Compositional Desugaring](https://github.com/CompSciCabal/SMRTYPRTY/issues/61) _(Huma)_
+* **August 25**: [Supercompilation: Ideas and Methods](https://github.com/CompSciCabal/SMRTYPRTY/issues/63) _(Greg)_
+* **September 1**: [Efficient Immutable Vectors](https://github.com/CompSciCabal/SMRTYPRTY/issues/40) _(Jim)_
+
 
 ---------------------------
 
+July 2017
+* July 7: [The Mystery of the Tower Revealed 2](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
+* June 14: [The Mystery of the Tower Revealed 3](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
+* July 21: [Stealthy Dopant Level Hardware Trojans](http://sharps.org/wp-content/uploads/BECKER-CHES.pdf) _(Leo)_
+
+June 2017
+* June 9: [On the expressive power of programming languages](http://www.sciencedirect.com/science/article/pii/016764239190036W) _(Leo)_
+* June 16: [On the expressive power of programming languages](http://www.sciencedirect.com/science/article/pii/016764239190036W) again
+* June 23: [The Design of Terralang](http://terralang.org/snapl-devito.pdf) _(Scott)_
+* June 30: [The Mystery of the Tower Revealed 1](https://github.com/CompSciCabal/SMRTYPRTY/issues/11) _(Dann)_
 
 May 2017:
 * May 5: [Incommensurability](http://www.dreamsongs.com/Files/Incommensurability.pdf)
