@@ -2,11 +2,12 @@
 
 ### July-August 2017
 * **July 28**: [Breaking through the normalization barrier: a self-interpreter for F-omega](https://github.com/CompSciCabal/SMRTYPRTY/issues/52) _(Ben)_
-* **August 4**: [Practical Coinduction?](https://github.com/CompSciCabal/SMRTYPRTY/issues/26) _(Dann)_
-* **August 11**: [The Imitation Game](https://github.com/CompSciCabal/SMRTYPRTY/issues/45) _(Scott)_
-* **August 18**: [Hygienic Resugaring of Compositional Desugaring](https://github.com/CompSciCabal/SMRTYPRTY/issues/61) _(Huma)_
-* **August 25**: [Supercompilation: Ideas and Methods](https://github.com/CompSciCabal/SMRTYPRTY/issues/63) _(Greg)_
-* **September 1**: [Efficient Immutable Vectors](https://github.com/CompSciCabal/SMRTYPRTY/issues/40) _(Jim)_
+* **August 4**: [Breaking through the normalization barrier: a self-interpreter for F-omega](https://github.com/CompSciCabal/SMRTYPRTY/issues/52) _(Ben)_
+* **August 11**: [Practical Coinduction?](https://github.com/CompSciCabal/SMRTYPRTY/issues/26) _(Dann)_
+* **August 18**: [The Imitation Game](https://github.com/CompSciCabal/SMRTYPRTY/issues/45) _(Scott)_
+* **August 25**: [Hygienic Resugaring of Compositional Desugaring](https://github.com/CompSciCabal/SMRTYPRTY/issues/61) _(Huma)_
+* **September 1**: [Supercompilation: Ideas and Methods](https://github.com/CompSciCabal/SMRTYPRTY/issues/63) _(Greg)_
+* **September 8**: [Efficient Immutable Vectors](https://github.com/CompSciCabal/SMRTYPRTY/issues/40) _(Jim)_
 
 
 ---------------------------
