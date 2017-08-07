@@ -2,7 +2,7 @@
 
 ##### Schedules
 
-Find links to our current and past meeting listings on the [Reading Schedule](https://github.com/CompSciCabal/SMRTYPRTY/wiki/Reading-Schedule) page.
+Find links to our current and past meeting listings on the [Reading Schedule](https://github.com/CompSciCabal/reading-material) page.
 
 ##### Community
 
