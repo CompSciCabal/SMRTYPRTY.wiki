@@ -136,6 +136,7 @@ https://engineering.purdue.edu/HIVELab/wiki/uploads/Main/qndreview.pdf
 - http://conal.net/papers/push-pull-frp/push-pull-frp.pdf
 
 **books**
+- https://leanprover.github.io/logic_and_proof/
 - [Compiling with Continuations](http://www.amazon.com/gp/product/052103311X)
 - http://www.gp-field-guide.org.uk
 - http://www.info.ucl.ac.be/~pvr/book.html
